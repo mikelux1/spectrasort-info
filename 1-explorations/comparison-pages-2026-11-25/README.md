@@ -25,22 +25,23 @@ the preview; that is expected.
 
 ## Layout consistency with the other comparison pages
 
-Checked against the two live "vs" pages (`/spectrasort-vs-google-photos/`,
-`/ai-photo-organizer-vs-apple-photos/`) on 26 Nov. Two real differences were fixed, one was kept:
+Rewritten on 26 Nov to use the two live "vs" pages (`/spectrasort-vs-google-photos/`,
+`/ai-photo-organizer-vs-apple-photos/`) as the template — in structure **and** in how the headline
+reads.
 
-- **Added the hero trust chips** — the three pills every other comparison page carries
-  (`100% on-device`, `Free 5 actions a week`, `$19.99 once — unlimited actions`). Their absence was
-  the most visible inconsistency.
-- **Added the pricing section** — the centred `Pricing / Five free actions a week. Pay once for
-  unlimited.` block with its own CTA, placed before the FAQ as on the vs pages. The new pages had
-  pricing only in the table and one FAQ answer.
-- **Kept the two-column intro.** The vs pages open with a single "What X is built for" prose block;
-  these pages open with "What Slidebox does well" / "Where SpectraSort differs". The two-column
-  block is used across the site's guide pages, and for an "alternative" search it answers the
-  reader's actual question — what does the other app do, what does this one do — in one screen.
-  Rewriting it to single-column would make the copy longer for no gain.
-- **Hero date label now matches the site convention**: `Updated 25 November 2026`; the
-  "Checked 31 October 2026" line stays under the table, where it describes the competitor facts.
+- **Headline:** `SpectraSort vs Slidebox.` / `SpectraSort vs Swipewipe.` The old "A Slidebox
+  alternative for the harder part." was a riddle; the vs form says exactly what the page is. The
+  search-facing `<title>` keeps the words "Slidebox Alternative" / "Swipewipe Alternative", because
+  those are the queries the pages are built to answer.
+- **Intro:** the single-column `What Slidebox is built for` / `What Swipewipe is built for` prose
+  block, matching the vs pages, instead of the two-column split.
+- **Relationship section:** a prose `Two different starting points` with two `h3` subheads
+  (`When Slidebox alone is enough`, `Using both`) — the same shape as the vs pages' `They share one
+  library, so use both` / `When Apple Photos alone is enough`.
+- **Table:** the same `Side by side` heading, with no extra intro paragraph; the "Checked 31 October
+  2026" line stays below the table, where it describes the competitor facts.
+- **Hero:** the three trust chips and the pricing block before the FAQ, both already added earlier
+  the same day; hero label `Updated 25 November 2026`, the site convention.
 
 ## Why two pages, not one
 
