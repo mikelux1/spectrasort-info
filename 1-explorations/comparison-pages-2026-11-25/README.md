@@ -32,16 +32,22 @@ reads.
 - **Headline:** `SpectraSort vs Slidebox.` / `SpectraSort vs Swipewipe.` The old "A Slidebox
   alternative for the harder part." was a riddle; the vs form says exactly what the page is. The
   search-facing `<title>` keeps the words "Slidebox Alternative" / "Swipewipe Alternative", because
-  those are the queries the pages are built to answer.
+  those are the queries the pages are built to answer — the one deliberate difference from the vs
+  pages' titles.
 - **Intro:** the single-column `What Slidebox is built for` / `What Swipewipe is built for` prose
-  block, matching the vs pages, instead of the two-column split.
-- **Relationship section:** a prose `Two different starting points` with two `h3` subheads
-  (`When Slidebox alone is enough`, `Using both`) — the same shape as the vs pages' `They share one
-  library, so use both` / `When Apple Photos alone is enough`.
-- **Table:** the same `Side by side` heading, with no extra intro paragraph; the "Checked 31 October
-  2026" line stays below the table, where it describes the competitor facts.
-- **Hero:** the three trust chips and the pricing block before the FAQ, both already added earlier
-  the same day; hero label `Updated 25 November 2026`, the site convention.
+  block. Like the vs pages, the second paragraph names what the app **doesn't** do — decide the
+  order, score quality, learn a taste profile — so the gap is stated before the table.
+- **Relationship section:** prose `Two different starting points` with one `h3`,
+  `When Slidebox alone is enough` / `When Swipewipe alone is enough` — the same shape as the vs
+  pages' `When Apple Photos alone is enough`. No "using both" subsection: two cleaners do not need
+  to be used together, and forcing the line read as an excuse.
+- **Tone on habit:** Swipewipe's streaks, prompts and widgets are described as mechanics, not as
+  the product's advantage. SpectraSort wants repeat use too; the page does not hand the habit lane
+  to the competitor.
+- **Table:** `Job` header, plain `Side by side` heading, no extra intro paragraph; the "Checked 31
+  October 2026" line stays below the table, where it describes the competitor facts.
+- **Hero and FAQ:** the three trust chips, the pricing block before the FAQ, and the FAQ section
+  class all match the vs pages; hero label `Updated 25 November 2026`, the site convention.
 
 ## Why two pages, not one
 
