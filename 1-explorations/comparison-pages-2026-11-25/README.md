@@ -23,6 +23,25 @@ Then open:
 The internal links (footer, related pages) point at the live site's paths and will not resolve from
 the preview; that is expected.
 
+## Layout consistency with the other comparison pages
+
+Checked against the two live "vs" pages (`/spectrasort-vs-google-photos/`,
+`/ai-photo-organizer-vs-apple-photos/`) on 26 Nov. Two real differences were fixed, one was kept:
+
+- **Added the hero trust chips** — the three pills every other comparison page carries
+  (`100% on-device`, `Free 5 actions a week`, `$19.99 once — unlimited actions`). Their absence was
+  the most visible inconsistency.
+- **Added the pricing section** — the centred `Pricing / Five free actions a week. Pay once for
+  unlimited.` block with its own CTA, placed before the FAQ as on the vs pages. The new pages had
+  pricing only in the table and one FAQ answer.
+- **Kept the two-column intro.** The vs pages open with a single "What X is built for" prose block;
+  these pages open with "What Slidebox does well" / "Where SpectraSort differs". The two-column
+  block is used across the site's guide pages, and for an "alternative" search it answers the
+  reader's actual question — what does the other app do, what does this one do — in one screen.
+  Rewriting it to single-column would make the copy longer for no gain.
+- **Hero date label now matches the site convention**: `Updated 25 November 2026`; the
+  "Checked 31 October 2026" line stays under the table, where it describes the competitor facts.
+
 ## Why two pages, not one
 
 They answer two different searches: **"slidebox alternative"** and **"swipewipe alternative"**.
