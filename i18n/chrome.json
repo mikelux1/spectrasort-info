@@ -27,7 +27,9 @@
         ["Choisir un sélecteur de photos", "best-photo-picker"],
         ["SpectraSort vs Photos Apple", "ai-photo-organizer-vs-apple-photos"],
         ["SpectraSort vs Google Photos", "spectrasort-vs-google-photos"],
-        ["App photo IA privée", "private-ai-photo-app"]
+        ["App photo IA privée", "private-ai-photo-app"],
+        ["Alternative à Slidebox", "slidebox-alternative"],
+        ["Alternative à Swipewipe", "swipewipe-alternative"]
       ],
       "productLinks": [
         ["Fonctionnalités", "features"],
@@ -40,7 +42,7 @@
         ["Dossier de presse", "press"]
       ],
       "appStore": "Télécharger sur l'App Store",
-      "updated": "Mis à jour le 1 décembre 2026",
+      "updated": "Mis à jour le 2 décembre 2026",
       "privacy": "Confidentialité",
       "terms": "Conditions",
       "support": "Assistance",
@@ -83,7 +85,9 @@
         ["Eine Fotoauswahl-App wählen", "best-photo-picker"],
         ["SpectraSort vs. Apple Fotos", "ai-photo-organizer-vs-apple-photos"],
         ["SpectraSort vs. Google Fotos", "spectrasort-vs-google-photos"],
-        ["Private KI-Foto-App", "private-ai-photo-app"]
+        ["Private KI-Foto-App", "private-ai-photo-app"],
+        ["Slidebox-Alternative", "slidebox-alternative"],
+        ["Swipewipe-Alternative", "swipewipe-alternative"]
       ],
       "productLinks": [
         ["Funktionen", "features"],
@@ -96,7 +100,7 @@
         ["Pressemappe", "press"]
       ],
       "appStore": "Im App Store laden",
-      "updated": "Aktualisiert am 1. Dezember 2026",
+      "updated": "Aktualisiert am 2. Dezember 2026",
       "privacy": "Datenschutz",
       "terms": "Nutzungsbedingungen",
       "support": "Support",
@@ -139,7 +143,9 @@
         ["Scegliere un selettore di foto", "best-photo-picker"],
         ["SpectraSort vs Foto di Apple", "ai-photo-organizer-vs-apple-photos"],
         ["SpectraSort vs Google Foto", "spectrasort-vs-google-photos"],
-        ["App foto IA privata", "private-ai-photo-app"]
+        ["App foto IA privata", "private-ai-photo-app"],
+        ["Alternativa a Slidebox", "slidebox-alternative"],
+        ["Alternativa a Swipewipe", "swipewipe-alternative"]
       ],
       "productLinks": [
         ["Funzioni", "features"],
@@ -152,7 +158,7 @@
         ["Cartella stampa", "press"]
       ],
       "appStore": "Scarica sull'App Store",
-      "updated": "Aggiornato il 1 dicembre 2026",
+      "updated": "Aggiornato il 2 dicembre 2026",
       "privacy": "Privacy",
       "terms": "Termini",
       "support": "Supporto",
@@ -195,7 +201,9 @@
         ["Elegir un selector de fotos", "best-photo-picker"],
         ["SpectraSort vs Fotos de Apple", "ai-photo-organizer-vs-apple-photos"],
         ["SpectraSort vs Google Fotos", "spectrasort-vs-google-photos"],
-        ["App de fotos con IA privada", "private-ai-photo-app"]
+        ["App de fotos con IA privada", "private-ai-photo-app"],
+        ["Alternativa a Slidebox", "slidebox-alternative"],
+        ["Alternativa a Swipewipe", "swipewipe-alternative"]
       ],
       "productLinks": [
         ["Funciones", "features"],
@@ -208,7 +216,7 @@
         ["Kit de prensa", "press"]
       ],
       "appStore": "Descargar en el App Store",
-      "updated": "Actualizado el 1 de diciembre de 2026",
+      "updated": "Actualizado el 2 de diciembre de 2026",
       "privacy": "Privacidad",
       "terms": "Términos",
       "support": "Soporte",
@@ -251,7 +259,9 @@
         ["Escolher um seletor de fotos", "best-photo-picker"],
         ["SpectraSort vs Fotos da Apple", "ai-photo-organizer-vs-apple-photos"],
         ["SpectraSort vs Google Fotos", "spectrasort-vs-google-photos"],
-        ["App de fotos com IA privado", "private-ai-photo-app"]
+        ["App de fotos com IA privado", "private-ai-photo-app"],
+        ["Alternativa ao Slidebox", "slidebox-alternative"],
+        ["Alternativa ao Swipewipe", "swipewipe-alternative"]
       ],
       "productLinks": [
         ["Recursos", "features"],
@@ -264,7 +274,7 @@
         ["Kit de imprensa", "press"]
       ],
       "appStore": "Baixar na App Store",
-      "updated": "Atualizado em 1 de dezembro de 2026",
+      "updated": "Atualizado em 2 de dezembro de 2026",
       "privacy": "Privacidade",
       "terms": "Termos",
       "support": "Suporte",

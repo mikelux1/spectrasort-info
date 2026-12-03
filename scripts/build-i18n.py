@@ -22,7 +22,7 @@ I18N = ROOT / 'i18n'
 BASE = 'https://spectrasort.app'
 APP_ID = '6757512134'
 APP_SLUG = 'spectrasort-ai-photo-picker'
-DATE = '2026-12-01'
+DATE = '2026-12-02'
 
 # English slug -> output path. `home` is the only one without a slug segment.
 PAGES = [
@@ -42,6 +42,8 @@ PAGES = [
     ('private-ai-photo-app', 'private-ai-photo-app'),
     ('ai-photo-organizer-vs-apple-photos', 'ai-photo-organizer-vs-apple-photos'),
     ('spectrasort-vs-google-photos', 'spectrasort-vs-google-photos'),
+    ('slidebox-alternative', 'slidebox-alternative'),
+    ('swipewipe-alternative', 'swipewipe-alternative'),
     ('ai-photo-picker-vs-photo-culling', 'ai-photo-picker-vs-photo-culling'),
     ('how-to-pick-best-photos-from-camera-roll', 'how-to-pick-best-photos-from-camera-roll'),
     ('vacation-photos-iphone', 'vacation-photos-iphone'),
@@ -326,6 +328,8 @@ CT_BY_PATH = {
     '/private-ai-photo-app/': 'web_privacy',
     '/ai-photo-organizer-vs-apple-photos/': 'web_vs_apple',
     '/spectrasort-vs-google-photos/': 'web_vs_google',
+    '/slidebox-alternative/': 'web_slidebox_alt',
+    '/swipewipe-alternative/': 'web_swipewipe_alt',
     '/ai-photo-picker-vs-photo-culling/': 'web_picker_vs_culling',
     '/how-to-pick-best-photos-from-camera-roll/': 'web_camera_roll',
     '/vacation-photos-iphone/': 'web_vacation',
