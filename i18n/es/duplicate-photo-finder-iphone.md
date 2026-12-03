@@ -15,12 +15,12 @@ breadcrumb: Buscador de fotos duplicadas
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
-      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 31 de octubre de 2026</span>
+      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 1 de diciembre de 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100% en el dispositivo</b> — nada se sube</span>
-      <span class="chip"><b>Gratis</b> 5 acciones por semana</span>
-      <span class="chip"><b>Un solo pago</b> — acciones ilimitadas</span>
+      <span class="chip"><b>Gratis</b> — ordenación ilimitada &middot; 5 acciones en lote/semana</span>
+      <span class="chip"><b>Un solo pago</b> — acciones en lote ilimitadas</span>
     </div>
   </div>
 </section>
@@ -103,8 +103,8 @@ breadcrumb: Buscador de fotos duplicadas
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Precios</span>
-      <h2>Cinco acciones gratis por semana. <span class="grad-text">Un solo pago</span> para tenerlas ilimitadas.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinco acciones gratis por semana, sin cuenta y sin tarjeta. Paga una sola vez para tener acciones ilimitadas. Sin suscripción. Nunca. Hecha por un desarrollador independiente que la usa cada día.</p>
+      <h2>Ordenación ilimitada, gratis. <span class="grad-text">Un solo pago</span> para acciones en lote ilimitadas.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Ordena y revisa gratis — cinco acciones en lote a la semana (compartir, favorito, álbum, eliminar). Un solo pago desbloquea acciones en lote ilimitadas, ordenaciones personalizadas y perfiles guardados.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
@@ -124,7 +124,7 @@ breadcrumb: Buscador de fotos duplicadas
       <details class="faq-item"><summary>¿Eliminar duplicados libera espacio al momento?</summary><div class="faq-answer">Las fotos eliminadas van al álbum Eliminados recientemente de iOS. Vacía ese álbum y el espacio vuelve al instante; déjalo y iOS lo borra a los 30 días. SpectraSort muestra el almacenamiento que libera cada Eliminar antes de que confirmes.</div></details>
       <details class="faq-item"><summary>¿Puedo elegir qué cuenta como duplicado?</summary><div class="faq-answer">Sí. Tres interruptores de apilado en Revisión: Duplicados (copias exactas), Ráfagas (tomas con segundos de diferencia) y Similares (la misma escena). Desactiva cualquiera y esas fotos aparecen sueltas.</div></details>
       <details class="faq-item"><summary>¿Puede encontrar fotos parecidas, no solo duplicados?</summary><div class="faq-answer">El mismo motor. Como esta foto clasifica toda la fototeca por parecido con una imagen que elijas; el interruptor Similares agrupa las parecidas en pilas dentro de cualquier ordenación. <a href="/es/find-best-photos-iphone/">Tres formas de encontrar tus mejores fotos →</a></div></details>
-      <details class="faq-item"><summary>¿El buscador de duplicados es gratis?</summary><div class="faq-answer">Duplicados se ejecuta gratis, tantas veces como quieras. Eliminar las copias es una acción, por muchas que haya, y cinco acciones por semana son gratis. Premium (un solo pago, sin suscripción) las hace ilimitadas.</div></details>
+      <details class="faq-item"><summary>¿El buscador de duplicados es gratis?</summary><div class="faq-answer">Duplicados se ejecuta gratis, tantas veces como quieras. Eliminar las copias es una acción en lote, por muchas que haya, y cinco acciones en lote por semana son gratis. Premium (un solo pago, sin suscripción) las hace ilimitadas.</div></details>
     </div>
   </div>
 </section>

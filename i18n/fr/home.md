@@ -18,12 +18,12 @@ ogDescription: Un sélecteur de photos IA et une app de tri qui classent votre p
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
             Télécharger sur l'App Store
           </a>
-          <span class="hero-meta">Gratuit · iPhone · iOS 18.5+<br>Mis à jour le 31 octobre 2026</span>
+          <span class="hero-meta">Gratuit · iPhone · iOS 18.5+<br>Mis à jour le 1 décembre 2026</span>
         </div>
         <div class="trust-chips">
           <span class="chip"><b>100 % sur l'appareil</b> — rien n'est envoyé</span>
-          <span class="chip"><b>Gratuit</b> 5 actions par semaine</span>
-          <span class="chip"><b>Un seul paiement</b> — actions illimitées</span>
+          <span class="chip"><b>Gratuit</b> — tri illimité &middot; 5 actions par lot/semaine</span>
+          <span class="chip"><b>Un seul paiement</b> — actions par lot illimitées</span>
         </div>
       </div>
       <div class="hero-shot rv in">
@@ -309,12 +309,12 @@ ogDescription: Un sélecteur de photos IA et une app de tri qui classent votre p
 <section id="pricing" class="rise">
   <div class="container pricing-hero rv">
     <span class="eyebrow">Tarifs</span>
-    <h2>Cinq actions gratuites par semaine. <span class="grad-text">Un seul paiement</span> pour l'illimité.</h2>
+    <h2>Tri illimité, gratuit. <span class="grad-text">Un seul paiement</span> pour des actions par lot illimitées.</h2>
     <div class="plan-panel">
       <div class="plan-cols">
         <div class="plan-col">
           <span class="plan">Gratuit</span>
-          <div class="amount">5 actions par semaine</div>
+          <div class="amount">5 actions par lot par semaine</div>
           <ul>
             <li><b>Tri illimité</b> — les six outils, Découvrir, tous les filtres</li>
             <li>Partager, ajouter aux favoris, ajouter à un album, supprimer — chacune compte une fois</li>
@@ -326,8 +326,8 @@ ogDescription: Un sélecteur de photos IA et une app de tri qui classent votre p
           <span class="plan">Premium</span>
           <div class="amount"><span class="grad-text">Un seul paiement</span></div>
           <ul>
-            <li><b>Actions illimitées</b></li>
-            <li>Tous les réglages de Studio — sept axes de qualité, la molette d'équilibre, des profils enregistrés</li>
+            <li><b>Actions par lot illimitées</b></li>
+            <li>Tris personnalisés et profils enregistrés dans Studio — sept axes de qualité, jusqu'à trois sujets, la molette d'équilibre</li>
             <li>Un achat lié à votre compte Apple — restaurable sur un nouveau téléphone</li>
             <li><b>Pas d'abonnement. Jamais.</b></li>
           </ul>
@@ -339,7 +339,7 @@ ogDescription: Un sélecteur de photos IA et une app de tri qui classent votre p
           Télécharger gratuitement
         </a>
         <p class="plan-note">iPhone · iOS 18.5+ · Passez à Premium dans l'app, quand vous voulez.</p>
-        <p class="plan-note"><a class="learn-more" href="/fr/pricing/">Ce qui compte comme action, et ce que Premium ajoute <span aria-hidden="true">&rsaquo;</span></a></p>
+        <p class="plan-note"><a class="learn-more" href="/fr/pricing/">Ce qui compte comme action par lot, et ce que Premium ajoute <span aria-hidden="true">&rsaquo;</span></a></p>
       </div>
     </div>
   </div>
@@ -356,7 +356,7 @@ ogDescription: Un sélecteur de photos IA et une app de tri qui classent votre p
       <details class="faq-item"><summary>SpectraSort utilise-t-il mes photos pour entraîner une IA ?</summary><div class="faq-answer">Non. Rien n'est envoyé, donc il n'y a rien sur quoi entraîner. Tout se passe sur votre iPhone, et l'auteur ne voit jamais vos photos.</div></details>
       <details class="faq-item"><summary>En quoi est-ce différent de Photos Apple ou de Google Photos ?</summary><div class="faq-answer">Ces apps sont faites pour parcourir et stocker. SpectraSort est fait pour sélectionner — il classe ce qu'il trouve selon ce que vous avez demandé, ou selon ce qu'il a appris de vos goûts, puis vous propose un parcours de vérification pour agir. Et tout est 100 % local : rien sur votre photothèque ne quitte le téléphone.</div></details>
       <details class="faq-item"><summary>C'est rapide à quel point ?</summary><div class="faq-answer">Quasi instantané une fois l'index sur l'appareil en place, même sur des milliers de photos. L'index se construit au premier tri — jusqu'à 100 photos par seconde sur les iPhone récents — et se met à jour automatiquement à l'arrivée de nouvelles photos.</div></details>
-      <details class="faq-item"><summary>Qu'est-ce qui est gratuit, et que débloque Premium ?</summary><div class="faq-answer">Cinq actions par semaine sont gratuites pour tout le monde, pour toujours — partager, ajouter aux favoris, ajouter à un album ou supprimer. Chacune compte une fois, quel que soit le nombre de photos, et le compteur se recharge le lundi. Le tri et la vérification sont gratuits et illimités. Un seul paiement débloque les actions illimitées et Studio (axes de qualité, molette d'équilibre, profils enregistrés). Sans abonnement.</div></details>
+      <details class="faq-item"><summary>Qu'est-ce qui est gratuit, et que débloque Premium ?</summary><div class="faq-answer">Le tri et la vérification sont gratuits et illimités pour toujours, avec cinq actions par lot par semaine — partager, ajouter aux favoris, ajouter à un album ou supprimer. Chacune compte une fois, quel que soit le nombre de photos, et le compteur se recharge le lundi. Un seul paiement débloque les actions par lot illimitées, les réglages personnalisés (sept axes de qualité, la molette d'équilibre) et les profils enregistrés dans Studio. Sans abonnement.</div></details>
       <details class="faq-item"><summary>Est-ce que ça libère de l'espace ?</summary><div class="faq-answer">Il supprime les photos que vous lui indiquez, via le circuit de suppression d'iOS : elles vont dans <b>Supprimés récemment</b>, et l'espace revient dès que vous videz cet album — ou automatiquement au bout de 30 jours. SpectraSort ne touche qu'à votre photothèque, jamais au reste du téléphone.</div></details>
       <details class="faq-item"><summary>Qu'est-ce que le profil Vos goûts ?</summary><div class="faq-answer">Un profil personnel qui se dessine à mesure que vous utilisez l'app, construit à partir des photos que vous gardez et de celles que vous écartez — tout sur votre appareil. Une fois qu'il a assez appris, il trie selon vos préférences. Affinez-le dans Studio, ou réinitialisez-le et reconstruisez-le quand vous voulez. Il ne quitte jamais votre téléphone.</div></details>
       <details class="faq-item"><summary>J'ai acheté Premium dans SpectraSort 2.x — est-ce que je le garde ?</summary><div class="faq-answer">Oui — même achat, il est repris automatiquement. S'il n'apparaît pas sur un nouveau téléphone, touchez Restaurer les achats dans les Réglages.</div></details>

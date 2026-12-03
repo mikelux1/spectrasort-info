@@ -15,12 +15,12 @@ breadcrumb: Choisir un sélecteur de photos
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
-      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 31 octobre 2026</span>
+      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 1 décembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % sur l'appareil</b> — rien n'est envoyé</span>
-      <span class="chip"><b>Gratuit</b> 5 actions par semaine</span>
-      <span class="chip"><b>Un seul paiement</b> — actions illimitées</span>
+      <span class="chip"><b>Gratuit</b> — tri illimité &middot; 5 actions par lot/semaine</span>
+      <span class="chip"><b>Un seul paiement</b> — actions par lot illimitées</span>
     </div>
   </div>
 </section>
@@ -49,7 +49,7 @@ breadcrumb: Choisir un sélecteur de photos
           <tr><th>Apprend vos goûts ?</th><td>Un profil construit à partir de vos propres choix et rejets</td><td class="yes">Oui — appris sur l'appareil, avec pause, réinitialisation et plusieurs profils</td></tr>
           <tr><th>Privé ?</th><td>Traitement sur l'appareil, sans compte</td><td class="yes">100 % en local — aucun envoi, aucun compte, aucun serveur sur le chemin</td></tr>
           <tr><th>Termine ?</th><td>Flux de vérification et enregistrement, partage ou suppression par lot</td><td class="yes">Vérification par balayage, Sélection auto, piles de similaires, Actions par lot</td></tr>
-          <tr><th>Prix ?</th><td>Compréhensible, sans frais à vie</td><td class="yes">5 actions/semaine gratuites &middot; un seul paiement pour l'illimité<span class="sub">Sans abonnement</span></td></tr>
+          <tr><th>Prix ?</th><td>Compréhensible, sans frais à vie</td><td class="yes">Tri illimité gratuit (5 actions par lot/semaine) &middot; un seul paiement pour l'illimité<span class="sub">Sans abonnement</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -73,8 +73,8 @@ breadcrumb: Choisir un sélecteur de photos
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Tarifs</span>
-      <h2>Cinq actions gratuites par semaine. <span class="grad-text">Un seul paiement</span> pour l'illimité.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinq actions gratuites par semaine, sans compte et sans carte bancaire. Un seul paiement pour des actions illimitées. Sans abonnement, jamais. Conçu par un développeur indépendant qui l'utilise tous les jours.</p>
+      <h2>Tri illimité, gratuit. <span class="grad-text">Un seul paiement</span> pour des actions par lot illimitées.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Triez et vérifiez gratuitement — cinq actions par lot par semaine (partager, favoris, album, supprimer). Un seul paiement débloque actions par lot illimitées, tris personnalisés et profils enregistrés.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
@@ -90,7 +90,7 @@ breadcrumb: Choisir un sélecteur de photos
     </div>
     <div class="faq-list rv">
       <details class="faq-item"><summary>Quel est le meilleur sélecteur de photos pour iPhone ?</summary><div class="faq-answer">Il n'y a pas de réponse unique, mais il existe une checklist fiable : classe-t-il au lieu de seulement trouver, apprend-il vos goûts, reste-t-il sur l'appareil, pouvez-vous y terminer le travail, et le prix est-il unique. SpectraSort répond oui aux cinq. Faites passer la même liste à tout ce que vous envisagez d'autre.</div></details>
-      <details class="faq-item"><summary>Existe-t-il des sélecteurs de photos gratuits ?</summary><div class="faq-answer">SpectraSort offre un tri illimité et cinq actions gratuites par semaine, en permanence. Premium, c'est un seul paiement pour des actions illimitées.</div></details>
+      <details class="faq-item"><summary>Existe-t-il des sélecteurs de photos gratuits ?</summary><div class="faq-answer">SpectraSort offre un tri illimité et cinq actions par lot gratuites par semaine, en permanence. Premium, c'est un seul paiement pour des actions par lot illimitées.</div></details>
       <details class="faq-item"><summary>Les apps de sélection de photos envoient-elles mes photos ?</summary><div class="faq-answer">Beaucoup le font, car le traitement cloud suppose d'envoyer votre photothèque. SpectraSort tourne sur le Neural Engine de l'iPhone ; rien n'est envoyé et il n'y a pas de compte. <a href="/fr/private-ai-photo-app/">En savoir plus sur ce fonctionnement →</a></div></details>
       <details class="faq-item"><summary>Quelle est la différence entre un sélecteur et un nettoyeur de photos ?</summary><div class="faq-answer">Un nettoyeur trouve ce qui est mauvais : doublons, captures d'écran, flou. Un sélecteur classe ce qui est bon, selon la qualité et vos goûts, et vous donne de quoi agir. SpectraSort inclut le versant nettoyage comme l'un de ses six outils.</div></details>
     </div>

@@ -15,12 +15,12 @@ breadcrumb: Funciones
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
-      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 31 de octubre de 2026</span>
+      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 1 de diciembre de 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % en el dispositivo</b> — nada se sube</span>
-      <span class="chip"><b>Gratis</b> 5 acciones a la semana</span>
-      <span class="chip"><b>Un solo pago</b> — acciones ilimitadas</span>
+      <span class="chip"><b>Gratis</b> — ordenación ilimitada &middot; 5 acciones en lote/semana</span>
+      <span class="chip"><b>Un solo pago</b> — acciones en lote ilimitadas</span>
     </div>
   </div>
 </section>
@@ -118,7 +118,7 @@ breadcrumb: Funciones
           <tr><th>Precio</th><td>Gratis: para siempre, no es una prueba</td><td class="yes">Un solo pago<span class="sub">Sin suscripción</span></td></tr>
           <tr><th>Ordenaciones</th><td class="yes">Ilimitadas</td><td class="yes">Ilimitadas</td></tr>
           <tr><th>Seis herramientas, Descubrir, filtros</th><td class="yes">Todo incluido</td><td class="yes">Todo incluido</td></tr>
-          <tr><th>Acciones: compartir, favorito, añadir a un álbum, eliminar</th><td>5 a la semana: cada una cuenta una vez, sin importar cuántas fotos; renovadas el lunes</td><td class="yes">Ilimitadas</td></tr>
+          <tr><th>Acciones en lote: compartir, favorito, añadir a un álbum, eliminar</th><td>5 a la semana: cada una cuenta una vez, sin importar cuántas fotos; renovadas el lunes</td><td class="yes">Ilimitadas</td></tr>
           <tr><th>Studio</th><td>Puedes abrirlo y verlo; ordenar desde él requiere Premium</td><td class="yes">Ordenaciones personalizadas y perfiles guardados: siete ejes, tres sujetos, rueda de equilibrio</td></tr>
           <tr><th>Cuenta o tarjeta para empezar</th><td class="yes">Ninguna</td><td>Compra con el Apple ID: se restaura en un teléfono nuevo</td></tr>
         </tbody>
@@ -183,7 +183,7 @@ breadcrumb: Funciones
     <div class="rv">
       <span class="eyebrow">Sigue leyendo</span>
       <div class="related-grid">
-        <a href="/es/pricing/">Precios<span>Qué es una ordenación y qué añade Premium</span></a>
+        <a href="/es/pricing/">Precios<span>Qué cuenta como acción en lote y qué añade Premium</span></a>
         <a href="/es/changelog/">Novedades<span>Todas las versiones, de la más reciente a la más antigua</span></a>
         <a href="/es/studio/">Studio<span>Los controles manuales en detalle</span></a>
       </div>

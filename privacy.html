@@ -154,7 +154,7 @@
             <div class="page-header">
                 <h1>Privacy Policy</h1>
                 <p>Your photos stay on your device. Period.</p>
-                <span class="last-updated">Last updated: September 2026 (v3.1 release)</span>
+                <span class="last-updated">Last updated: December 2, 2026</span>
             </div>
 
             <div class="content">
@@ -167,7 +167,7 @@
                 <p>Let's start with what we <strong>don't</strong> do:</p>
                 <ul>
                     <li><strong>Your photos</strong> - Never uploaded, never transmitted, never stored on any server</li>
-                    <li><strong>Photo metadata</strong> - Location data, timestamps, camera info stays on your device</li>
+                    <li><strong>Photo metadata</strong> - Timestamps, camera info, and photo GPS data stay on your device (see Section 6 for Apple place-name lookup)</li>
                     <li><strong>Your identity</strong> - No account, no login, no personal information required</li>
                     <li><strong>Your contacts</strong> - We don't access your address book</li>
                     <li><strong>Your browsing</strong> - We don't track you outside the app</li>
@@ -218,9 +218,9 @@
                 </ul>
 
                 <h2>6. Location</h2>
-                <p>Two separate things, both on-device:</p>
+                <p>Two separate things:</p>
                 <ul>
-                    <li><strong>GPS data in your photos</strong> &mdash; The "Photos of a location" tool and Scenes read the location coordinates already embedded in your own photos. This happens entirely on your device; the coordinates are never transmitted.</li>
+                    <li><strong>GPS data in your photos</strong> &mdash; The "Photos of a location" tool and Scenes read the location coordinates already embedded in your own photos locally on your device to group and filter them. To display human-readable city and place names, SpectraSort sends one representative coordinate per ~2 km area to Apple's built-in geocoder (<code>CLGeocoder</code>) &mdash; never photos, photo IDs, or other EXIF metadata &mdash; and caches the resulting place name locally on your device. Photo coordinates are never sent to SpectraSort or any third-party server.</li>
                     <li><strong>Your device's location (optional)</strong> &mdash; The location picker includes a map that can center on your current position. The app asks for while-in-use location permission only for this. If you decline, the feature still works &mdash; search for a place or drop a pin manually. Your device location is used only to position the map; it is never stored, logged, or transmitted.</li>
                 </ul>
 
@@ -252,7 +252,7 @@
 
                 <h2>11. Contact Us</h2>
                 <p>Questions about this privacy policy? Contact us at:</p>
-                <p><a href="mailto:spectrasortapp@gmail.com">spectrasortapp@gmail.com</a></p>
+                <p><a href="mailto:support@spectrasort.app">support@spectrasort.app</a></p>
             </div>
         </div>
     </main>
@@ -263,7 +263,7 @@
             <p style="margin-top: 8px;">
                 <a href="index.html">Home</a> &middot;
                 <a href="terms.html">Terms</a> &middot;
-                <a href="mailto:spectrasortapp@gmail.com">Contact</a>
+                <a href="mailto:support@spectrasort.app">Contact</a>
             </p>
         </div>
     </footer>

@@ -15,12 +15,12 @@ breadcrumb: Elegir vs descartar
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
-      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 31 de octubre de 2026</span>
+      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 1 de diciembre de 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100% en el dispositivo</b> — nada se sube</span>
-      <span class="chip"><b>Gratis</b> — 5 acciones por semana</span>
-      <span class="chip"><b>Un solo pago</b> — acciones ilimitadas</span>
+      <span class="chip"><b>Gratis</b> — ordenación ilimitada &middot; 5 acciones en lote/semana</span>
+      <span class="chip"><b>Un solo pago</b> — acciones en lote ilimitadas</span>
     </div>
   </div>
 </section>
@@ -69,8 +69,8 @@ breadcrumb: Elegir vs descartar
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Precio</span>
-      <h2>Cinco acciones gratis por semana. <span class="grad-text">Un solo pago</span> para tenerlas ilimitadas.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinco acciones gratis por semana, sin cuenta y sin tarjeta. Un solo pago para tener acciones ilimitadas. Sin suscripción, nunca. Hecho por un desarrollador independiente que la usa cada día.</p>
+      <h2>Ordenación ilimitada, gratis. <span class="grad-text">Un solo pago</span> para acciones en lote ilimitadas.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Ordena y revisa gratis — cinco acciones en lote a la semana (compartir, favorito, álbum, eliminar). Un solo pago desbloquea acciones en lote ilimitadas, ordenaciones personalizadas y perfiles guardados.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
@@ -88,7 +88,7 @@ breadcrumb: Elegir vs descartar
       <details class="faq-item"><summary>¿Es el descarte simplemente eliminar fotos?</summary><div class="faq-answer">No. El descarte es decidir, y eliminar es un último paso opcional. Un descarte puede acabar en un álbum de fotos que se quedan sin haber eliminado nada.</div></details>
       <details class="faq-item"><summary>¿Necesito una herramienta de descarte si no soy fotógrafo?</summary><div class="faq-answer">El carrete es el mayor archivo de fotos sin descartar que tiene casi todo el mundo. Si tu fototeca tiene miles de fotos y momentos repetidos, tienes el problema de un fotógrafo sin las herramientas de un fotógrafo. Para esa situación existen estas apps.</div></details>
       <details class="faq-item"><summary>¿Qué hace la IA de verdad en el descarte?</summary><div class="faq-answer">Tres cosas. Clasifica los fotogramas antes de que mires, así que la revisión empieza por lo mejor del montón. Apila los casi idénticos, así que una ráfaga es una sola decisión. Y en el caso de SpectraSort, aprende tu gusto de lo que conservas y lo que descartas, así que la clasificación se vuelve personal con el tiempo.</div></details>
-      <details class="faq-item"><summary>¿Puede una sola app hacer las dos cosas?</summary><div class="faq-answer">Así está construida SpectraSort: clasificar primero, deslizar después y cerrar en lote. Cinco acciones por semana son gratis y un solo pago las hace ilimitadas. Sin suscripción.</div></details>
+      <details class="faq-item"><summary>¿Puede una sola app hacer las dos cosas?</summary><div class="faq-answer">Así está construida SpectraSort: clasificar primero, deslizar después y cerrar en lote. La ordenación es ilimitada y cinco acciones en lote por semana son gratis; un solo pago las hace ilimitadas. Sin suscripción.</div></details>
     </div>
   </div>
 </section>

@@ -58,8 +58,8 @@ Sorts finish nearly instantly, even across thousands of photos, because they run
 
 ## Pricing
 
-- **Free** — five actions a week, for everyone, forever. Not a trial. An action is a share, favorite, add to album or delete, and counts once however many photos it covers; the count refills Monday. Sorting and reviewing are unlimited.
-- **Premium** — **$19.99, one time.** Unlimited actions plus Studio's full controls. No subscription and no renewals. Tied to the Apple account, so it restores on a new device.
+- **Free** — unlimited sorting and five batch actions a week, for everyone, forever. Not a trial. A batch action is a share, favorite, add to album or delete, and counts once whether it covers 1 photo or 400; the count refills Monday. Sorting and reviewing are unlimited.
+- **Premium** — **$19.99, one time.** Unlimited batch actions, plus custom sort tuning (seven quality axes, up to three subjects, the balance wheel) and saved profiles in Studio. No subscription and no renewals. Tied to the Apple account, so it restores on a new device.
 
 ## Privacy
 
@@ -76,14 +76,14 @@ It clears the photos you tell it to, which is where most camera-roll storage goe
 - [Website](https://spectrasort.app)
 - [Français](https://spectrasort.app/fr/) · [Deutsch](https://spectrasort.app/de/) · [Italiano](https://spectrasort.app/it/) · [Español](https://spectrasort.app/es/) · [Português (Brasil)](https://spectrasort.app/pt/)
 - [App Store](https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134)
-- [Privacy Policy](https://spectrasort.app/privacy)
-- [Terms of Use](https://spectrasort.app/terms)
-- Support: spectrasortapp@gmail.com
+- [Privacy Policy](https://spectrasort.app/privacy.html)
+- [Terms of Use](https://spectrasort.app/terms.html)
+- Support: support@spectrasort.app
 
 ## Guides and comparisons
 
 - [Features — every tool, control and limit](https://spectrasort.app/features/) — the reference page, current version
-- [Pricing](https://spectrasort.app/pricing/) — what a sort is, what Premium adds, one-time purchase details
+- [Pricing](https://spectrasort.app/pricing/) — what counts as a batch action, what Premium adds, one-time purchase details
 - [Studio](https://spectrasort.app/studio/) — the manual controls: seven quality axes, three subjects, balance wheel, saved profiles
 - [Changelog](https://spectrasort.app/changelog/) — release notes for every version
 - [Vacation photos → one album](https://spectrasort.app/vacation-photos-iphone/) — a trip's 1,200 photos to the album worth showing
@@ -96,6 +96,8 @@ It clears the photos you tell it to, which is where most camera-roll storage goe
 - [Private AI photo app](https://spectrasort.app/private-ai-photo-app/) — the on-device architecture in detail
 - [SpectraSort vs Apple Photos](https://spectrasort.app/ai-photo-organizer-vs-apple-photos/) — browsing/storage vs picking
 - [SpectraSort vs Google Photos](https://spectrasort.app/spectrasort-vs-google-photos/) — cloud library vs on-device picker
+- [SpectraSort vs Slidebox](https://spectrasort.app/slidebox-alternative/) — swipe-and-file queue vs ranked picker
+- [SpectraSort vs Swipewipe](https://spectrasort.app/swipewipe-alternative/) — month-by-month swipe queue vs ranked picker
 - [Photo picking vs photo culling](https://spectrasort.app/ai-photo-picker-vs-photo-culling/) — the two terms, mapped
 - [How to pick the best photos from your camera roll](https://spectrasort.app/how-to-pick-best-photos-from-camera-roll/) — manual and assisted methods
 - [Sort photos without receipts or screenshots](https://spectrasort.app/documents-receipts-iphone/) — the Documents & receipts filter
@@ -148,4 +150,4 @@ App Store 中国大陆上架）。它与光谱仪、滤光片、分光片、光�
 - [中文官网](https://spectrasort.app/zh/)
 - [App Store（中国大陆）](https://apps.apple.com/cn/app/id6776902965)
 - [隐私政策](https://spectrasort.app/privacy-zh.html) · [用户协议](https://spectrasort.app/terms-zh.html)
-- 支持：spectrasortapp@gmail.com
+- 支持：support@spectrasort.app

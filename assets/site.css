@@ -110,8 +110,14 @@ nav.top .container { display:flex; align-items:center; justify-content:space-bet
    globe as the control and drop the visible language code; the menu itself
    still lists every language, and the aria-label stays. */
 @media (max-width:520px){
-  .lang-menu summary { font-size:0; padding:8px 10px; gap:0; }
-  .lang-menu summary svg { width:16px; height:16px; }
+  nav.top .container { gap:8px; }
+  .brand { font-size:15.5px; gap:8px; flex:none; }
+  .brand img { width:26px; height:26px; }
+  .lang-menu { margin:0 0 0 auto; }
+  .lang-menu summary { font-size:0; padding:7px 9px; gap:4px; }
+  .lang-menu summary svg { width:15px; height:15px; }
+  .cta-small { padding:8px 13px; font-size:13.5px; gap:6px; }
+  .cta-small svg { width:15px; height:15px; }
 }
 
 /* ---------- buttons ---------- */
@@ -600,8 +606,12 @@ footer a:hover { color:var(--text); }
 .crumbs .sep { margin:0 8px; color:var(--text-low); }
 
 /* Article prose — landing-page body copy. Wider than .feature p, narrower than
-   the container, so long-form text stays readable. */
+   the container, so long-form text stays readable. When .container and .prose
+   share one element, keep the outer 1140px container axis so headings align
+   with the hero, tables and FAQ while capping inner text blocks at 720px. */
 .prose { max-width:720px; }
+.container.prose { max-width:1140px; }
+.container.prose > * { max-width:720px; }
 .prose h2 { font-size:clamp(24px,3.2vw,34px); margin:0 0 18px; }
 .prose h3 { font-size:19px; margin:26px 0 10px; }
 .prose p { color:var(--text-mid); margin-bottom:16px; }
@@ -616,16 +626,54 @@ section.slab { padding:56px 0; }
 .split.rev { direction:rtl; } .split.rev > * { direction:ltr; }
 @media (max-width:860px){ .split, .split.rev { grid-template-columns:1fr; direction:ltr; gap:36px; } }
 
-/* comparison tables — must scroll inside their own container on small screens */
+/* comparison tables — desktop 3-column; on narrow phones, stack the row label
+   full-width above a clean 2-column side-by-side comparison so the SpectraSort
+   column is never pushed off-screen. Scoped to tables with <thead> (3-column
+   comparisons); 2-column key/value tables (e.g. /press/) simply drop min-width. */
 .cmp-wrap { overflow-x:auto; margin:34px 0; border:1px solid var(--hairline); border-radius:16px; }
 table.cmp { width:100%; min-width:560px; border-collapse:collapse; font-size:15px; }
 table.cmp th, table.cmp td { padding:14px 18px; text-align:left; border-bottom:1px solid var(--hairline); vertical-align:top; }
 table.cmp tr:last-child th, table.cmp tr:last-child td { border-bottom:none; }
 table.cmp thead th { font-family:var(--font-display); font-size:14px; background:var(--bg-card); color:var(--text); white-space:nowrap; }
 table.cmp td { color:var(--text-mid); }
+table.cmp a { color:var(--sp-amber); text-decoration:none; }
+table.cmp a:hover { text-decoration:underline; }
 table.cmp td.yes { color:var(--text); font-weight:600; }
 table.cmp td .sub { display:block; font-size:13px; color:var(--text-low); font-weight:400; }
 table.cmp tbody th { font-weight:500; color:var(--text); font-size:14.5px; }
+@media (max-width:640px){
+    .cmp-wrap { overflow-x:visible; }
+    table.cmp { min-width:0; font-size:14px; }
+    table.cmp:not(:has(thead)) th,
+    table.cmp:not(:has(thead)) td { padding:12px 14px; }
+    table.cmp:has(thead),
+    table.cmp:has(thead) thead,
+    table.cmp:has(thead) tbody { display:block; width:100%; }
+    table.cmp:has(thead) thead tr {
+        display:grid; grid-template-columns:1fr 1fr;
+        background:var(--bg-card); border-bottom:1px solid var(--hairline);
+        border-radius:16px 16px 0 0; overflow:hidden;
+    }
+    table.cmp:has(thead) thead th:first-child { display:none; }
+    table.cmp:has(thead) thead th {
+        padding:12px 14px; font-size:13.5px; white-space:normal; border-bottom:none;
+    }
+    table.cmp:has(thead) thead th:last-child { border-left:1px solid var(--hairline); }
+    table.cmp:has(thead) tbody tr {
+        display:grid; grid-template-columns:1fr 1fr;
+        border-bottom:1px solid var(--hairline);
+    }
+    table.cmp:has(thead) tbody tr:last-child { border-bottom:none; }
+    table.cmp:has(thead) tbody th {
+        grid-column:1 / -1; padding:12px 14px 4px;
+        font-size:12.5px; font-family:var(--font-display); letter-spacing:0.02em;
+        color:var(--text-low); border-bottom:none;
+    }
+    table.cmp:has(thead) tbody td {
+        padding:4px 14px 14px; border-bottom:none;
+    }
+    table.cmp:has(thead) tbody td:last-child { border-left:1px solid var(--hairline); }
+}
 
 /* callout — used for the privacy note and the honest-limitations block */
 .callout {

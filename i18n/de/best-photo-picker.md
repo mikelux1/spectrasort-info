@@ -15,12 +15,12 @@ breadcrumb: Eine Fotoauswahl-App wählen
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Im App Store laden
       </a>
-      <span class="hero-meta">Kostenlos &middot; iPhone &middot; iOS 18.5 oder neuer &middot; Aktualisiert am 31. Oktober 2026</span>
+      <span class="hero-meta">Kostenlos &middot; iPhone &middot; iOS 18.5 oder neuer &middot; Aktualisiert am 1. Dezember 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % auf dem Gerät</b> — nichts wird hochgeladen</span>
-      <span class="chip"><b>Kostenlos</b> 5 Aktionen pro Woche</span>
-      <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Aktionen</span>
+      <span class="chip"><b>Kostenlos</b> — unbegrenzt sortieren &middot; 5 Stapelaktionen/Woche</span>
+      <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Stapelaktionen</span>
     </div>
   </div>
 </section>
@@ -49,7 +49,7 @@ breadcrumb: Eine Fotoauswahl-App wählen
           <tr><th>Lernt deinen Geschmack?</th><td>Ein Profil aus deinen eigenen Behalten- und Verwerfen-Entscheidungen</td><td class="yes">Ja — auf dem Gerät gelernt, pausierbar, zurücksetzbar, mehrere Profile</td></tr>
           <tr><th>Privat?</th><td>Verarbeitung auf dem Gerät, kein Konto nötig</td><td class="yes">100 % auf dem Gerät — keine Uploads, kein Konto, kein Server im Weg</td></tr>
           <tr><th>Schließt ab?</th><td>Überprüfungs-Ablauf plus Sammel-Sichern/Teilen/Löschen</td><td class="yes">Wisch-Überprüfung, Auto-Auswahl, Stapel für Ähnliche, Stapelaktionen</td></tr>
-          <tr><th>Preis?</th><td>Verständlich, keine Dauerkosten</td><td class="yes">5 Aktionen/Woche kostenlos &middot; einmal zahlen für unbegrenzt<span class="sub">Kein Abo</span></td></tr>
+          <tr><th>Preis?</th><td>Verständlich, keine Dauerkosten</td><td class="yes">Unbegrenzt sortieren (5 Stapelaktionen/Woche) &middot; einmal zahlen für unbegrenzt<span class="sub">Kein Abo</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -73,8 +73,8 @@ breadcrumb: Eine Fotoauswahl-App wählen
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Preise</span>
-      <h2>Fünf kostenlose Aktionen pro Woche. <span class="grad-text">Einmal zahlen</span>, dann unbegrenzt.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Fünf kostenlose Aktionen pro Woche, ohne Konto und ohne Kreditkarte. Einmal zahlen für unbegrenzte Aktionen. Kein Abo, nie. Gebaut von einem unabhängigen Entwickler, der sie täglich benutzt.</p>
+      <h2>Unbegrenzt sortieren, kostenlos. <span class="grad-text">Einmal zahlen</span> für unbegrenzte Stapelaktionen.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Sortiere und prüfe kostenlos — fünf Stapelaktionen pro Woche (teilen, Favorit, Album, löschen). Einmal zahlen schaltet unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile frei.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Im App Store laden
       </a>
@@ -90,7 +90,7 @@ breadcrumb: Eine Fotoauswahl-App wählen
     </div>
     <div class="faq-list rv">
       <details class="faq-item"><summary>Welche ist die beste Fotoauswahl für iPhone?</summary><div class="faq-answer">Es gibt keine einzelne Antwort, aber eine verlässliche Checkliste: Sortiert sie statt nur zu finden, lernt sie deinen Geschmack, bleibt sie auf dem Gerät, kannst du die Arbeit in ihr beenden, und ist der Preis einmalig? SpectraSort beantwortet alle fünf mit Ja. Halte alles andere, was du erwägst, an dieselbe Liste.</div></details>
-      <details class="faq-item"><summary>Gibt es kostenlose Fotoauswahlen?</summary><div class="faq-answer">SpectraSort bietet unbegrenztes Sortieren und fünf kostenlose Aktionen pro Woche, dauerhaft. Premium bedeutet: einmal zahlen für unbegrenzte Aktionen.</div></details>
+      <details class="faq-item"><summary>Gibt es kostenlose Fotoauswahlen?</summary><div class="faq-answer">SpectraSort bietet unbegrenztes Sortieren und fünf kostenlose Stapelaktionen pro Woche, dauerhaft. Premium bedeutet: einmal zahlen für unbegrenzte Stapelaktionen.</div></details>
       <details class="faq-item"><summary>Laden Fotoauswahl-Apps meine Fotos hoch?</summary><div class="faq-answer">Viele tun es, weil Cloud-Verarbeitung bedeutet, die Mediathek hochzuladen. SpectraSort läuft stattdessen auf der Neural Engine des iPhone; nichts wird hochgeladen, und es gibt kein Konto. <a href="/de/private-ai-photo-app/">Mehr dazu, wie das funktioniert →</a></div></details>
       <details class="faq-item"><summary>Was ist der Unterschied zwischen einer Fotoauswahl und einem Foto-Reiniger?</summary><div class="faq-answer">Ein Reiniger findet, was schlecht ist: Duplikate, Screenshots, Unschärfe. Eine Fotoauswahl sortiert, was gut ist — nach Qualität und deinem eigenen Geschmack — und gibt dir eine Möglichkeit, darauf zu handeln. SpectraSort enthält die Reinigungsseite als eines seiner sechs Werkzeuge.</div></details>
     </div>

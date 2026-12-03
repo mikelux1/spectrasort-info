@@ -15,12 +15,12 @@ breadcrumb: vs Apple Photos
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Baixar na App Store
       </a>
-      <span class="hero-meta">Grátis &middot; iPhone &middot; iOS 18.5+ &middot; Atualizado em 31 de outubro de 2026</span>
+      <span class="hero-meta">Grátis &middot; iPhone &middot; iOS 18.5+ &middot; Atualizado em 1 de dezembro de 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100% no aparelho</b> — nada é enviado</span>
-      <span class="chip"><b>Grátis</b> 5 ações por semana</span>
-      <span class="chip"><b>Um único pagamento</b> — ações ilimitadas</span>
+      <span class="chip"><b>Grátis</b> — classificação ilimitada &middot; 5 ações em lote/semana</span>
+      <span class="chip"><b>Um único pagamento</b> — ações em lote ilimitadas</span>
     </div>
   </div>
 </section>
@@ -48,7 +48,7 @@ breadcrumb: vs Apple Photos
           <tr><th>Duplicatas</th><td>Mesclagem de exatas e quase exatas</td><td class="yes">Mais rajadas e parecidas, empilhadas com a mais nítida marcada</td></tr>
           <tr><th>Revisar e agir</th><td>Manual, foto a foto</td><td class="yes">Revisão por deslize, Modo Guiado, Ações em lote</td></tr>
           <tr><th>Roda no aparelho</th><td class="yes">Sim</td><td class="yes">Sim — e sem conta</td></tr>
-          <tr><th>Preço</th><td>Incluído<span class="sub">O armazenamento do iCloud é uma assinatura</span></td><td>5 ações por semana grátis &middot; um único pagamento para ações ilimitadas<span class="sub">Sem assinatura</span></td></tr>
+          <tr><th>Preço</th><td>Incluído<span class="sub">O armazenamento do iCloud é uma assinatura</span></td><td>Classificação ilimitada grátis (5 ações em lote/semana) &middot; um único pagamento para ilimitadas<span class="sub">Sem assinatura</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -69,8 +69,8 @@ breadcrumb: vs Apple Photos
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Preços</span>
-      <h2>Cinco ações grátis por semana. <span class="grad-text">Pague uma vez</span> para ter ilimitado.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinco ações grátis por semana, sem conta e sem cartão de crédito. Um único pagamento libera ações ilimitadas. Sem assinatura, nunca. Feito por um desenvolvedor independente que usa o app todos os dias.</p>
+      <h2>Classificação ilimitada, grátis. <span class="grad-text">Pague uma vez</span> para ações em lote ilimitadas.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Classifique e revise grátis — cinco ações em lote por semana (compartilhar, favoritar, álbum, apagar). Um único pagamento libera ações em lote ilimitadas, classificações personalizadas e perfis salvos.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Baixar na App Store
       </a>

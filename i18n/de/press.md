@@ -10,7 +10,7 @@ breadcrumb: Presse
   <div class="container">
     <div class="crumbs"><a href="/de/">SpectraSort</a><span class="sep">&#8250;</span>Presse</div>
     <h1>Die <span class="grad-text">Pressemappe.</span></h1>
-    <p class="lead">Alles, was du zum Prüfen von SpectraSort brauchst: die Fakten, die Screenshots und einen Kontakt. Aktualisiert am 31. Oktober 2026, mit Version 3.2.</p>
+    <p class="lead">Alles, was du zum Prüfen von SpectraSort brauchst: die Fakten, die Screenshots und einen Kontakt. Aktualisiert am 1. Dezember 2026, mit Version 3.2.</p>
     <div>
       <a class="cta" href="/press/spectrasort-press-kit.zip">Pressemappe herunterladen</a>
       <span class="hero-meta">ZIP &middot; Icon, Screenshots, Faktenblatt</span>
@@ -32,13 +32,13 @@ breadcrumb: Presse
           <tr><th>Was es ist</th><td>Eine KI-Fotoauswahl für iPhone. Sie sortiert eine Mediathek nach Qualität und nach einem Geschmacksprofil, das aus dem gelernt wird, was man behält und verwirft. Sie sortiert auch aus, entfernt Duplikate und räumt auf.</td></tr>
           <tr><th>Plattform</th><td>iPhone, iOS 18.5 oder neuer. Keine Version für iPad, Mac, Android oder Web.</td></tr>
           <tr><th>Sprachen</th><td>Englisch, Französisch, Deutsch, Italienisch, Spanisch und Portugiesisch (Brasilien). Die Ausgabe für das chinesische Festland ist 光谱挑片.</td></tr>
-          <tr><th>Preis</th><td>Kostenloser Download. Fünf Aktionen pro Woche sind dauerhaft kostenlos; einmal zahlen für unbegrenzte Aktionen und Studio. Kein Abo, kein Konto, keine Kreditkarte zum Start.</td></tr>
+          <tr><th>Preis</th><td>Kostenloser Download. Unbegrenztes Sortieren und fünf Stapelaktionen pro Woche dauerhaft kostenlos; einmal zahlen für unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile in Studio. Kein Abo, kein Konto, keine Kreditkarte zum Start.</td></tr>
           <tr><th>Datenschutz</th><td>100 % auf dem Gerät. Suche, Bewertung und Geschmacksprofil laufen auf der Neural Engine des iPhone. Keine Foto-Uploads, kein Konto, kein SpectraSort-Server.</td></tr>
           <tr><th>Tempo</th><td>Bis zu 100 Fotos pro Sekunde auf aktuellen iPhones. Der Index wird bei der ersten Sortierung aufgebaut und danach automatisch aktuell gehalten.</td></tr>
           <tr><th>Werkzeuge</th><td>Sechs Werkzeuge mit je einem Tippen: Dein Geschmack, Beste Aufnahmen, Motiv finden, Wie dieses Foto, Duplikate, Fotos von einem Ort. Studio ergänzt sieben Qualitätsachsen, bis zu drei Motive und gespeicherte Profile. Die Texteingabe in Motiv finden funktioniert vorerst auf Englisch; die Vorlagen funktionieren in jeder Sprache.</td></tr>
           <tr><th>Erste Veröffentlichung</th><td>Januar 2026. Version 3.2 erschien im November 2026.</td></tr>
           <tr><th>Entwickler</th><td>Mike Lu, unabhängiger Entwickler.</td></tr>
-          <tr><th>Kontakt</th><td><a href="mailto:spectrasortapp@gmail.com">spectrasortapp@gmail.com</a></td></tr>
+          <tr><th>Kontakt</th><td><a href="mailto:support@spectrasort.app">support@spectrasort.app</a></td></tr>
         </tbody>
       </table>
     </div>

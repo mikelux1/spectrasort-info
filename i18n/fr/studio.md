@@ -81,7 +81,7 @@ breadcrumb: Studio
     <div class="rv">
       <span class="eyebrow">Tarifs</span>
       <h2>Inclus avec Premium — <span class="grad-text">un seul paiement.</span></h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Les six outils en un geste sont gratuits, avec cinq actions gratuites par semaine. Studio fait partie de Premium : tris personnalisés et profils enregistrés, plus les actions illimitées — un seul paiement, sans abonnement.</p>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Triez et vérifiez gratuitement — cinq actions par lot par semaine (partager, favoris, album, supprimer). Un seul paiement débloque actions par lot illimitées, tris personnalisés et profils enregistrés.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
@@ -101,7 +101,7 @@ breadcrumb: Studio
       <details class="faq-item"><summary>Personnaliser change-t-il mon profil Vos goûts ?</summary><div class="faq-answer">Non. La personnalisation crée une copie personnalisée ; le profil appris reste intact et continue d'apprendre. Vous pouvez le réinitialiser ou le reconstruire depuis les Réglages à tout moment.</div></details>
       <details class="faq-item"><summary>Peut-on trier par sujet et par qualité dans le même tri ?</summary><div class="faq-answer">Oui — c'est fait pour ça, la molette d'équilibre. Tournez-la vers Sujets et une bonne photo du bon sujet l'emporte ; vers Qualité, l'image la plus nette et la mieux composée l'emporte, quel que soit son contenu.</div></details>
       <details class="faq-item"><summary>Un profil Studio s'applique-t-il aux tris Doublons et lieu ?</summary><div class="faq-answer">Oui. Le profil sélectionné pilote chaque tri, donc la photo gardée d'une pile ou le meilleur cliché d'une ville est jugé selon vos critères. La grille de vérification indique le profil qui a trié.</div></details>
-      <details class="faq-item"><summary>Studio est-il gratuit ?</summary><div class="faq-answer">Studio fait partie de Premium — un seul paiement, sans abonnement. Vous pouvez l'ouvrir dans l'offre gratuite et regarder ; les tris personnalisés et les profils enregistrés demandent Premium. Les six outils en un geste restent gratuits, avec cinq actions gratuites par semaine.</div></details>
+      <details class="faq-item"><summary>Studio est-il gratuit ?</summary><div class="faq-answer">Studio fait partie de Premium — un seul paiement, sans abonnement. Vous pouvez l'ouvrir dans l'offre gratuite et regarder ; les tris personnalisés et les profils enregistrés demandent Premium. Les six outils en un geste restent gratuits, avec cinq actions par lot gratuites par semaine.</div></details>
     </div>
   </div>
 </section>

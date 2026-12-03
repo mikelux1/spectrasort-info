@@ -15,12 +15,12 @@ breadcrumb: Fonctionnalités
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
-      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 31 octobre 2026</span>
+      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 1 décembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % sur l'appareil</b> — rien n'est envoyé</span>
-      <span class="chip"><b>Gratuit</b> 5 actions par semaine</span>
-      <span class="chip"><b>Un seul paiement</b> — actions illimitées</span>
+      <span class="chip"><b>Gratuit</b> — tri illimité &middot; 5 actions par lot/semaine</span>
+      <span class="chip"><b>Un seul paiement</b> — actions par lot illimitées</span>
     </div>
   </div>
 </section>
@@ -118,7 +118,7 @@ breadcrumb: Fonctionnalités
           <tr><th>Prix</th><td>Gratuit — pour toujours, pas un essai</td><td class="yes">Un seul paiement<span class="sub">Sans abonnement</span></td></tr>
           <tr><th>Tris</th><td class="yes">Illimités</td><td class="yes">Illimités</td></tr>
           <tr><th>Six outils, Découvrir, filtres</th><td class="yes">Tout inclus</td><td class="yes">Tout inclus</td></tr>
-          <tr><th>Actions — partager, ajouter aux favoris, ajouter à un album, supprimer</th><td>5 par semaine — chacune compte une fois, quel que soit le nombre de photos ; rechargées le lundi</td><td class="yes">Illimitées</td></tr>
+          <tr><th>Actions par lot — partager, ajouter aux favoris, ajouter à un album, supprimer</th><td>5 par semaine — chacune compte une fois, quel que soit le nombre de photos ; rechargées le lundi</td><td class="yes">Illimitées</td></tr>
           <tr><th>Studio</th><td>Ouvrez et regardez ; trier depuis Studio demande Premium</td><td class="yes">Tris personnalisés et profils enregistrés : sept axes, trois sujets, molette d'équilibre</td></tr>
           <tr><th>Compte ou carte pour commencer</th><td class="yes">Aucun</td><td>Achat avec l'identifiant Apple — restaurable sur un nouveau téléphone</td></tr>
         </tbody>
@@ -183,7 +183,7 @@ breadcrumb: Fonctionnalités
     <div class="rv">
       <span class="eyebrow">À lire aussi</span>
       <div class="related-grid">
-        <a href="/fr/pricing/">Tarifs<span>Ce qu'est un tri, ce que Premium ajoute</span></a>
+        <a href="/fr/pricing/">Tarifs<span>Ce qui compte comme action par lot, ce que Premium ajoute</span></a>
         <a href="/fr/changelog/">Nouveautés<span>Chaque version, la plus récente d'abord</span></a>
         <a href="/fr/studio/">Studio<span>Les réglages manuels en détail</span></a>
       </div>

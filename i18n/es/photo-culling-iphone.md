@@ -15,12 +15,12 @@ breadcrumb: Selección de fotos en iPhone
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
-      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 31 de octubre de 2026</span>
+      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Actualizado el 1 de diciembre de 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100% en el dispositivo</b> — nada se sube</span>
-      <span class="chip"><b>Gratis</b> 5 acciones por semana</span>
-      <span class="chip"><b>Un solo pago</b> — acciones ilimitadas</span>
+      <span class="chip"><b>Gratis</b> — ordenación ilimitada &middot; 5 acciones en lote/semana</span>
+      <span class="chip"><b>Un solo pago</b> — acciones en lote ilimitadas</span>
     </div>
   </div>
 </section>
@@ -102,8 +102,8 @@ breadcrumb: Selección de fotos en iPhone
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Precios</span>
-      <h2>Cinco acciones gratis por semana. <span class="grad-text">Un solo pago</span> para tenerlas ilimitadas.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinco acciones gratis por semana, sin cuenta y sin tarjeta. Paga una sola vez para tener acciones ilimitadas. Sin suscripción. Nunca. Hecha por un desarrollador independiente que la usa cada día.</p>
+      <h2>Ordenación ilimitada, gratis. <span class="grad-text">Un solo pago</span> para acciones en lote ilimitadas.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Ordena y revisa gratis — cinco acciones en lote a la semana (compartir, favorito, álbum, eliminar). Un solo pago desbloquea acciones en lote ilimitadas, ordenaciones personalizadas y perfiles guardados.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
@@ -122,7 +122,7 @@ breadcrumb: Selección de fotos en iPhone
       <details class="faq-item"><summary>¿Puede seleccionar automáticamente?</summary><div class="faq-answer">Sí, en gran parte. La clasificación ya juzga cada imagen, y Autoselección reparte toda la cola por esas puntuaciones con un toque: las mejores a Conservadas, las intermedias a Mantenidas y las más flojas a Descartadas. Repasas el resultado, y no se aplica nada a tu fototeca hasta que tocas una acción.</div></details>
       <details class="faq-item"><summary>¿Seleccionar es solo eliminar fotos?</summary><div class="faq-answer">No. Seleccionar es decidir; eliminar es un último paso opcional. Acciones en lote puede igual de fácil guardar tus elegidas en un álbum o en la hoja de compartir y dejar todo lo demás en paz. Consulta <a href="/es/ai-photo-picker-vs-photo-culling/">selector frente a selección</a> para más sobre la diferencia.</div></details>
       <details class="faq-item"><summary>¿Eliminar las fotos descartadas libera espacio al momento?</summary><div class="faq-answer">Tan rápido como quieras. Las fotos eliminadas van al álbum Eliminados recientemente de iOS; vacíalo allí y el almacenamiento vuelve al instante, o déjalo y iOS lo borra a los 30 días. SpectraSort muestra el almacenamiento que libera cada Eliminar antes de que confirmes.</div></details>
-      <details class="faq-item"><summary>¿Cuánto cuesta?</summary><div class="faq-answer">Cinco acciones por semana son gratis, para siempre. Premium es un solo pago para tener acciones ilimitadas y todos los controles de Studio. Sin suscripción.</div></details>
+      <details class="faq-item"><summary>¿Cuánto cuesta?</summary><div class="faq-answer">Ordenar y revisar son gratis e ilimitados para siempre, con cinco acciones en lote a la semana. Premium es un solo pago para acciones en lote ilimitadas, ordenaciones personalizadas (siete ejes de calidad y hasta tres sujetos) y perfiles guardados en Studio. Sin suscripción.</div></details>
     </div>
   </div>
 </section>

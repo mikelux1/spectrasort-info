@@ -81,7 +81,7 @@ breadcrumb: Studio
     <div class="rv">
       <span class="eyebrow">Preise</span>
       <h2>In Premium enthalten — <span class="grad-text">einmal zahlen.</span></h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Die sechs Werkzeuge mit einem Tippen sind kostenlos, mit fünf kostenlosen Aktionen pro Woche. Studio gehört zu Premium: eigene Sortierungen und gespeicherte Profile, plus unbegrenzte Aktionen — ein Kauf, kein Abo.</p>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Sortiere und prüfe kostenlos — fünf Stapelaktionen pro Woche (teilen, Favorit, Album, löschen). Einmal zahlen schaltet unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile frei.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Im App Store laden
       </a>
@@ -101,7 +101,7 @@ breadcrumb: Studio
       <details class="faq-item"><summary>Verändert das Anpassen mein Profil Dein Geschmack?</summary><div class="faq-answer">Nein. Beim Anpassen entsteht eine eigene Kopie; das gelernte Profil bleibt unberührt und lernt weiter. Du kannst es jederzeit in den Einstellungen zurücksetzen oder neu aufbauen.</div></details>
       <details class="faq-item"><summary>Kann ich in einer Sortierung nach Motiv und Qualität zugleich sortieren?</summary><div class="faq-answer">Ja — dafür ist das Balance-Rad da. Dreh es Richtung Motive, gewinnt ein gutes Foto vom richtigen Ding; dreh es Richtung Qualität, gewinnt das schärfste, bestkomponierte Bild, egal was es zeigt.</div></details>
       <details class="faq-item"><summary>Gilt ein Studio-Profil auch für Duplikate und Ortssortierungen?</summary><div class="faq-answer">Ja. Das gewählte Profil steuert jede Sortierung, also wird der Treffer in einem Stapel oder die beste Aufnahme einer Stadt nach deinen Kriterien beurteilt. Das Überprüfungsraster nennt das Profil, das sortiert hat.</div></details>
-      <details class="faq-item"><summary>Ist Studio kostenlos?</summary><div class="faq-answer">Studio gehört zu Premium — einmal zahlen, kein Abo. Du kannst es in der kostenlosen Version öffnen und ansehen; eigene Sortierungen und gespeicherte Profile brauchen Premium. Die sechs Werkzeuge mit einem Tippen bleiben kostenlos, mit fünf kostenlosen Aktionen pro Woche.</div></details>
+      <details class="faq-item"><summary>Ist Studio kostenlos?</summary><div class="faq-answer">Studio gehört zu Premium — einmal zahlen, kein Abo. Du kannst es in der kostenlosen Version öffnen und ansehen; eigene Sortierungen und gespeicherte Profile brauchen Premium. Die sechs Werkzeuge mit einem Tippen bleiben kostenlos, mit fünf kostenlosen Stapelaktionen pro Woche.</div></details>
     </div>
   </div>
 </section>

@@ -15,12 +15,12 @@ breadcrumb: Sélection vs tri
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
-      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 31 octobre 2026</span>
+      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 1 décembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % sur l'appareil</b> — rien n'est envoyé</span>
-      <span class="chip"><b>Gratuit</b> 5 actions par semaine</span>
-      <span class="chip"><b>Un seul paiement</b> — actions illimitées</span>
+      <span class="chip"><b>Gratuit</b> — tri illimité &middot; 5 actions par lot/semaine</span>
+      <span class="chip"><b>Un seul paiement</b> — actions par lot illimitées</span>
     </div>
   </div>
 </section>
@@ -69,8 +69,8 @@ breadcrumb: Sélection vs tri
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Tarifs</span>
-      <h2>Cinq actions gratuites par semaine. <span class="grad-text">Un seul paiement</span> pour l'illimité.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinq actions gratuites par semaine, sans compte et sans carte bancaire. Un seul paiement pour des actions illimitées. Sans abonnement, jamais. Développé par un développeur indépendant qui l'utilise tous les jours.</p>
+      <h2>Tri illimité, gratuit. <span class="grad-text">Un seul paiement</span> pour des actions par lot illimitées.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Triez et vérifiez gratuitement — cinq actions par lot par semaine (partager, favoris, album, supprimer). Un seul paiement débloque actions par lot illimitées, tris personnalisés et profils enregistrés.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
@@ -88,7 +88,7 @@ breadcrumb: Sélection vs tri
       <details class="faq-item"><summary>Le tri, c'est juste supprimer des photos ?</summary><div class="faq-answer">Non. Le tri est une décision ; la suppression n'en est qu'une dernière étape facultative. Un tri peut se terminer par un album de photos gardées, sans rien supprimer du tout.</div></details>
       <details class="faq-item"><summary>Ai-je besoin d'un outil de tri si je ne suis pas photographe ?</summary><div class="faq-answer">La pellicule est la plus grande archive photo non triée que possède la plupart des gens. Si votre photothèque compte des milliers de photos et des moments répétés, vous avez le problème d'un photographe sans les outils d'un photographe. C'est pour cette situation que ces apps existent.</div></details>
       <details class="faq-item"><summary>Que fait vraiment l'IA dans le tri ?</summary><div class="faq-answer">Trois choses. Elle classe les images avant que vous regardiez, donc la vérification commence par le haut de la pile. Elle empile les quasi-identiques, donc une rafale coûte une décision. Et dans le cas de SpectraSort, elle apprend vos goûts à partir de ce que vous gardez et écartez : le classement devient personnel avec le temps.</div></details>
-      <details class="faq-item"><summary>Une seule app peut faire les deux ?</summary><div class="faq-answer">C'est ainsi que SpectraSort est construite : classer d'abord, balayer ensuite, tout finir par lot. Cinq actions par semaine sont gratuites, et un seul paiement les rend illimitées. Sans abonnement.</div></details>
+      <details class="faq-item"><summary>Une seule app peut faire les deux ?</summary><div class="faq-answer">C'est ainsi que SpectraSort est construite : classer d'abord, balayer ensuite, tout finir par lot. Le tri est illimité et cinq actions par lot par semaine sont gratuites ; un seul paiement les rend illimitées. Sans abonnement.</div></details>
     </div>
   </div>
 </section>

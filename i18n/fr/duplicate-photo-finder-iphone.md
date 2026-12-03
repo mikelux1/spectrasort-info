@@ -15,12 +15,12 @@ breadcrumb: Détecteur de doublons
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
-      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 31 octobre 2026</span>
+      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 1 décembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % sur l'appareil</b> — rien n'est envoyé</span>
-      <span class="chip"><b>Gratuit</b> 5 actions par semaine</span>
-      <span class="chip"><b>Un seul paiement</b> — actions illimitées</span>
+      <span class="chip"><b>Gratuit</b> — tri illimité &middot; 5 actions par lot/semaine</span>
+      <span class="chip"><b>Un seul paiement</b> — actions par lot illimitées</span>
     </div>
   </div>
 </section>
@@ -103,8 +103,8 @@ breadcrumb: Détecteur de doublons
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Tarifs</span>
-      <h2>Cinq actions gratuites par semaine. <span class="grad-text">Un seul paiement</span> pour l'illimité.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinq actions gratuites par semaine, sans compte et sans carte bancaire. Un seul paiement pour des actions illimitées. Sans abonnement, jamais. Conçu par un développeur indépendant qui l'utilise tous les jours.</p>
+      <h2>Tri illimité, gratuit. <span class="grad-text">Un seul paiement</span> pour des actions par lot illimitées.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Triez et vérifiez gratuitement — cinq actions par lot par semaine (partager, favoris, album, supprimer). Un seul paiement débloque actions par lot illimitées, tris personnalisés et profils enregistrés.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
@@ -124,7 +124,7 @@ breadcrumb: Détecteur de doublons
       <details class="faq-item"><summary>Supprimer les doublons libère-t-il l'espace tout de suite ?</summary><div class="faq-answer">Les photos supprimées arrivent dans l'album Supprimés récemment d'iOS. Videz cet album et l'espace revient immédiatement ; laissez-le et iOS l'efface après 30 jours. SpectraSort affiche l'espace libéré par chaque suppression avant que vous confirmiez.</div></details>
       <details class="faq-item"><summary>Puis-je choisir ce qui compte comme doublon ?</summary><div class="faq-answer">Oui. Trois interrupteurs d'empilement dans la Vérification : Doublons (copies exactes), Rafales (prises à quelques secondes d'intervalle) et Similaires (la même scène). Désactivez-en un et ces photos s'affichent seules.</div></details>
       <details class="faq-item"><summary>Peut-il trouver des photos similaires, pas seulement des doublons ?</summary><div class="faq-answer">Même moteur. Comme cette photo classe toute la photothèque par ressemblance avec une image que vous choisissez ; l'interrupteur Similaires regroupe les similaires en piles dans n'importe quel tri. <a href="/fr/find-best-photos-iphone/">Trois façons de trouver vos meilleures photos →</a></div></details>
-      <details class="faq-item"><summary>Le détecteur de doublons est-il gratuit ?</summary><div class="faq-answer">L'outil Doublons est gratuit à lancer, aussi souvent que vous voulez. Supprimer les copies compte pour une action, quel que soit leur nombre, et cinq actions par semaine sont gratuites. Premium (un seul paiement, sans abonnement) les rend illimitées.</div></details>
+      <details class="faq-item"><summary>Le détecteur de doublons est-il gratuit ?</summary><div class="faq-answer">L'outil Doublons est gratuit à lancer, aussi souvent que vous voulez. Supprimer les copies compte pour une action par lot, quel que soit leur nombre, et cinq actions par lot par semaine sont gratuites. Premium (un seul paiement, sans abonnement) les rend illimitées.</div></details>
     </div>
   </div>
 </section>

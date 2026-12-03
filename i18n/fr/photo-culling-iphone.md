@@ -15,12 +15,12 @@ breadcrumb: Tri de photos sur iPhone
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
-      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 31 octobre 2026</span>
+      <span class="hero-meta">Gratuit &middot; iPhone &middot; iOS 18.5+ &middot; Mis à jour le 1 décembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % sur l'appareil</b> — rien n'est envoyé</span>
-      <span class="chip"><b>Gratuit</b> 5 actions par semaine</span>
-      <span class="chip"><b>Un seul paiement</b> — actions illimitées</span>
+      <span class="chip"><b>Gratuit</b> — tri illimité &middot; 5 actions par lot/semaine</span>
+      <span class="chip"><b>Un seul paiement</b> — actions par lot illimitées</span>
     </div>
   </div>
 </section>
@@ -102,8 +102,8 @@ breadcrumb: Tri de photos sur iPhone
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Tarifs</span>
-      <h2>Cinq actions gratuites par semaine. <span class="grad-text">Un seul paiement</span> pour l'illimité.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinq actions gratuites par semaine, sans compte et sans carte bancaire. Un seul paiement pour des actions illimitées. Sans abonnement, jamais. Conçu par un développeur indépendant qui l'utilise tous les jours.</p>
+      <h2>Tri illimité, gratuit. <span class="grad-text">Un seul paiement</span> pour des actions par lot illimitées.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Triez et vérifiez gratuitement — cinq actions par lot par semaine (partager, favoris, album, supprimer). Un seul paiement débloque actions par lot illimitées, tris personnalisés et profils enregistrés.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
@@ -122,7 +122,7 @@ breadcrumb: Tri de photos sur iPhone
       <details class="faq-item"><summary>Peut-il trier automatiquement ?</summary><div class="faq-answer">Oui, en grande partie. Le classement juge déjà chaque image, et Sélection auto range toute la file selon ces scores en un geste : les meilleures dans Conservées, le milieu dans Gardées, les plus faibles dans Écartées. Vous survolez le résultat, et rien n'est appliqué à votre photothèque avant que vous touchiez une action.</div></details>
       <details class="faq-item"><summary>Trier, est-ce juste supprimer des photos ?</summary><div class="faq-answer">Non. Trier, c'est décider ; supprimer est une dernière étape facultative. Actions par lot peut tout aussi bien enregistrer vos choix dans un album ou dans la feuille de partage et laisser le reste intact. Voir <a href="/fr/ai-photo-picker-vs-photo-culling/">sélection vs tri de photos</a> pour en savoir plus sur la différence.</div></details>
       <details class="faq-item"><summary>Supprimer les photos triées libère-t-il l'espace tout de suite ?</summary><div class="faq-answer">Aussi vite que vous le voulez. Les photos supprimées arrivent dans l'album Supprimés récemment d'iOS ; videz-le et l'espace revient immédiatement, ou laissez-le et iOS l'efface après 30 jours. SpectraSort affiche l'espace libéré par chaque suppression avant que vous confirmiez.</div></details>
-      <details class="faq-item"><summary>Combien ça coûte ?</summary><div class="faq-answer">Cinq actions par semaine sont gratuites, pour toujours. Premium, c'est un seul paiement pour des actions illimitées et tous les réglages de Studio. Sans abonnement.</div></details>
+      <details class="faq-item"><summary>Combien ça coûte ?</summary><div class="faq-answer">Le tri et la vérification sont gratuits et illimités pour toujours, avec cinq actions par lot par semaine. Premium, c'est un seul paiement pour des actions par lot illimitées, les réglages personnalisés (sept axes de qualité et jusqu'à trois sujets) et les profils enregistrés dans Studio. Sans abonnement.</div></details>
     </div>
   </div>
 </section>

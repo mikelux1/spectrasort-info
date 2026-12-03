@@ -16,12 +16,12 @@ breadcrumb: Selettore foto IA per iPhone
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Scarica sull'App Store
       </a>
-      <span class="hero-meta">Gratis · iPhone · iOS 18.5+ · Aggiornato il 31 ottobre 2026</span>
+      <span class="hero-meta">Gratis · iPhone · iOS 18.5+ · Aggiornato il 1 dicembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100% sul dispositivo</b> — niente caricamenti</span>
-      <span class="chip"><b>Gratis</b> 5 azioni a settimana</span>
-      <span class="chip"><b>Un solo pagamento</b> — azioni illimitate</span>
+      <span class="chip"><b>Gratis</b> — ordinamento illimitato &middot; 5 azioni multiple/settimana</span>
+      <span class="chip"><b>Un solo pagamento</b> — azioni multiple illimitate</span>
     </div>
   </div>
 </section>
@@ -108,8 +108,8 @@ breadcrumb: Selettore foto IA per iPhone
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Prezzi</span>
-      <h2>Cinque azioni gratis a settimana. <span class="grad-text">Paghi una volta</span> per averle illimitate.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinque azioni gratuite a settimana, per sempre: nessun account, nessuna carta di credito. Paghi una volta per azioni illimitate. Nessun abbonamento. Mai.</p>
+      <h2>Ordinamento illimitato, gratis. <span class="grad-text">Paghi una volta</span> per azioni multiple illimitate.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Ordina e rivedi gratis — cinque azioni multiple a settimana (condividi, preferiti, album, elimina). Un solo pagamento sblocca azioni multiple illimitate, ordinamenti personalizzati e profili salvati.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Scarica sull'App Store
@@ -129,7 +129,7 @@ breadcrumb: Selettore foto IA per iPhone
       <details class="faq-item"><summary>In cosa è diverso dalla ricerca foto?</summary><div class="faq-answer">La ricerca ti dice quali foto corrispondono, quindi una ricerca «mare» restituisce tutte le 87 foto di mare. Un selettore classifica quelle 87 e mette in cima le migliori. SpectraSort fa entrambe le cose; ogni ricerca torna classificata. Vedi <a href="/it/ai-photo-picker-vs-photo-culling/">selezione vs scrematura delle foto</a> per il confronto completo.</div></details>
       <details class="faq-item"><summary>SpectraSort carica le mie foto per sceglierle?</summary><div class="faq-answer">No. La ricerca, la valutazione e il profilo di gusto girano tutti sul Neural Engine del tuo iPhone. Nessun caricamento, nessun account, nessun server SpectraSort nel mezzo.</div></details>
       <details class="faq-item"><summary>Elimina le foto da solo?</summary><div class="faq-answer">No. Niente viene applicato finché non tocchi, e le eliminazioni passano sempre dalla finestra di conferma di Foto di sistema, nell'album Eliminati di recente di iOS: recuperabili per 30 giorni, o cancellate nel momento in cui lo svuoti.</div></details>
-      <details class="faq-item"><summary>Quanto costa?</summary><div class="faq-answer">Cinque azioni a settimana sono gratuite, per sempre: non è una prova. Un solo pagamento per azioni illimitate e tutti i controlli dello Studio. Nessun abbonamento.</div></details>
+      <details class="faq-item"><summary>Quanto costa?</summary><div class="faq-answer">Ordinare e rivedere sono gratis e illimitati per sempre, con cinque azioni multiple a settimana: non è una prova. Un solo pagamento sblocca azioni multiple illimitate, ordinamenti personalizzati (sette assi di qualità e fino a tre soggetti) e profili salvati in Studio. Nessun abbonamento.</div></details>
     </div>
   </div>
 </section>

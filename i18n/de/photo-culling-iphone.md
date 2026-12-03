@@ -15,12 +15,12 @@ breadcrumb: Fotos aussortieren auf dem iPhone
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Im App Store laden
       </a>
-      <span class="hero-meta">Kostenlos &middot; iPhone &middot; iOS 18.5 oder neuer &middot; Aktualisiert am 31. Oktober 2026</span>
+      <span class="hero-meta">Kostenlos &middot; iPhone &middot; iOS 18.5 oder neuer &middot; Aktualisiert am 1. Dezember 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % auf dem Gerät</b> — nichts wird hochgeladen</span>
-      <span class="chip"><b>Kostenlos</b> 5 Aktionen pro Woche</span>
-      <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Aktionen</span>
+      <span class="chip"><b>Kostenlos</b> — unbegrenzt sortieren &middot; 5 Stapelaktionen/Woche</span>
+      <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Stapelaktionen</span>
     </div>
   </div>
 </section>
@@ -102,8 +102,8 @@ breadcrumb: Fotos aussortieren auf dem iPhone
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Preise</span>
-      <h2>Fünf kostenlose Aktionen pro Woche. <span class="grad-text">Einmal zahlen</span>, dann unbegrenzt.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Fünf kostenlose Aktionen pro Woche, ohne Konto und ohne Kreditkarte. Einmal zahlen für unbegrenzte Aktionen. Kein Abo, nie. Gebaut von einem unabhängigen Entwickler, der sie täglich benutzt.</p>
+      <h2>Unbegrenzt sortieren, kostenlos. <span class="grad-text">Einmal zahlen</span> für unbegrenzte Stapelaktionen.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Sortiere und prüfe kostenlos — fünf Stapelaktionen pro Woche (teilen, Favorit, Album, löschen). Einmal zahlen schaltet unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile frei.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Im App Store laden
       </a>
@@ -122,7 +122,7 @@ breadcrumb: Fotos aussortieren auf dem iPhone
       <details class="faq-item"><summary>Kann sie automatisch aussortieren?</summary><div class="faq-answer">Ja, weitgehend. Die Sortierung beurteilt ohnehin jede Aufnahme, und Auto-Auswahl verteilt die ganze Warteschlange mit einem Tippen nach diesen Punkten: die besten in Behalten, die mittleren in Belassen, die schwächsten in Verworfen. Du überfliegst das Ergebnis, und nichts wird auf deine Mediathek angewendet, bis du eine Aktion tippst.</div></details>
       <details class="faq-item"><summary>Ist Aussortieren einfach Fotos löschen?</summary><div class="faq-answer">Nein. Aussortieren ist entscheiden; Löschen ist ein optionaler letzter Schritt. Stapelaktionen können deine Auswahl genauso gut in einem Album oder im Teilen-Menü sichern und alles andere in Ruhe lassen. Mehr zum Unterschied unter <a href="/de/ai-photo-picker-vs-photo-culling/">Fotoauswahl vs. Aussortieren</a>.</div></details>
       <details class="faq-item"><summary>Gibt das Löschen aussortierter Fotos sofort Speicher frei?</summary><div class="faq-answer">So schnell, wie du willst. Gelöschte Fotos landen im Ordner „Zuletzt gelöscht“ von iOS; leerst du ihn dort, ist der Speicher sofort zurück — oder du lässt ihn und iOS räumt nach 30 Tagen auf. SpectraSort zeigt vor der Bestätigung, wie viel Speicher jedes Löschen freigibt.</div></details>
-      <details class="faq-item"><summary>Was kostet es?</summary><div class="faq-answer">Fünf Aktionen pro Woche sind dauerhaft kostenlos. Premium bedeutet: einmal zahlen für unbegrenzte Aktionen plus die vollen Regler von Studio. Kein Abo.</div></details>
+      <details class="faq-item"><summary>Was kostet es?</summary><div class="faq-answer">Sortieren und Überprüfen sind dauerhaft kostenlos und unbegrenzt, plus fünf Stapelaktionen pro Woche. Premium bedeutet: einmal zahlen für unbegrenzte Stapelaktionen, eigene Sortierungen (sieben Qualitätsachsen und bis zu drei Motive) und gespeicherte Profile in Studio. Kein Abo.</div></details>
     </div>
   </div>
 </section>

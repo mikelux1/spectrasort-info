@@ -1,16 +1,16 @@
 ---
-title: SpectraSort Preise — 5 kostenlose Aktionen pro Woche, einmal zahlen für unbegrenzt
-description: SpectraSort enthält fünf kostenlose Aktionen pro Woche, dauerhaft. Einmal zahlen für unbegrenzte Aktionen und Studios volle Kontrolle. Kein Abo, kein Konto, keine Kreditkarte zum Start.
-ogTitle: SpectraSort Preise — 5 kostenlose Aktionen pro Woche, einmal zahlen
-ogDescription: Fünf kostenlose Aktionen pro Woche, dauerhaft. Einmal zahlen für unbegrenzte Aktionen und Studios volle Kontrolle. Kein Abo.
+title: SpectraSort Preise — Unbegrenzt sortieren, 5 Stapelaktionen/Woche, einmal zahlen
+description: Unbegrenzt sortieren dauerhaft kostenlos, plus fünf Stapelaktionen pro Woche. Einmal zahlen für unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile in Studio. Kein Abo, kein Konto, keine Karte.
+ogTitle: SpectraSort Preise — Unbegrenzt sortieren, 5 Stapelaktionen/Woche
+ogDescription: Unbegrenzt sortieren kostenlos, plus fünf Stapelaktionen pro Woche. Einmal zahlen für unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile in Studio. Kein Abo.
 breadcrumb: Preise
 ---
 
 <section class="page-hero">
   <div class="container">
     <div class="crumbs"><a href="/de/">SpectraSort</a><span class="sep">&#8250;</span>Preise</div>
-    <h1>Fünf kostenlose Aktionen pro Woche. <span class="grad-text">Einmal zahlen</span> für unbegrenzt.</h1>
-    <p class="lead">SpectraSort ist eine KI-Fotoauswahl fürs iPhone, die deine Mediathek nach Qualität und deinem eigenen Geschmack sortiert. Sie sortiert auch aus, entfernt Duplikate und räumt auf. Einmal zahlen, kein Abo. Fünf Aktionen pro Woche sind kostenlos, dauerhaft — keine Testversion. Einmal zahlen für unbegrenzte Aktionen und Studio. Es gibt kein Abo, weil es nichts zu abonnieren gibt: keinen Server, kein Konto, nichts von dir außerhalb deines Telefons gespeichert.</p>
+    <h1>Unbegrenzt sortieren, kostenlos. <span class="grad-text">Einmal zahlen</span> für unbegrenzte Stapelaktionen.</h1>
+    <p class="lead">SpectraSort ist eine KI-Fotoauswahl fürs iPhone, die deine Mediathek nach Qualität und deinem eigenen Geschmack sortiert. Sie sortiert auch aus, entfernt Duplikate und räumt auf. Sortieren ist unbegrenzt und fünf Stapelaktionen pro Woche sind dauerhaft kostenlos — keine Testversion. Einmal zahlen schaltet unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile in Studio frei. Es gibt kein Abo, weil es nichts zu abonnieren gibt: keinen Server, kein Konto, nichts von dir außerhalb deines Telefons gespeichert.</p>
     <div class="trust-chips">
       <span class="chip"><b>Kein Konto</b> zum Start</span>
       <span class="chip"><b>Keine Karte</b> zum Start</span>
@@ -25,7 +25,7 @@ breadcrumb: Preise
       <div class="plan-cols">
         <div class="plan-col">
           <span class="plan">Kostenlos</span>
-          <div class="amount">5 Aktionen pro Woche</div>
+          <div class="amount">5 Stapelaktionen pro Woche</div>
           <ul>
             <li><b>Unbegrenzt sortieren</b> — alle sechs Werkzeuge, Entdecken, jeder Filter</li>
             <li>Teilen, als Favorit markieren, zu einem Album hinzufügen, löschen — jede zählt einmal</li>
@@ -37,7 +37,7 @@ breadcrumb: Preise
           <span class="plan">Premium</span>
           <div class="amount"><span class="grad-text">Einmal zahlen</span></div>
           <ul>
-            <li><b>Unbegrenzte Aktionen</b></li>
+            <li><b>Unbegrenzte Stapelaktionen</b></li>
             <li>Studio — eigene Sortierungen und gespeicherte Profile: sieben Qualitätsachsen, bis zu drei Motive, das Balance-Rad</li>
             <li>Ein Kauf, an dein Apple-Konto gebunden — wird auf einem neuen Telefon wiederhergestellt</li>
             <li><b>Kein Abo. Niemals.</b></li>
@@ -61,13 +61,13 @@ breadcrumb: Preise
       <div class="rv prose">
         <span class="eyebrow">Was zählt</span>
         <h2>Tu etwas mit deinen besten Fotos: <span class="grad-text">teilen, als Favorit markieren, zu einem Album hinzufügen, löschen.</span></h2>
-        <p>Jede davon zählt als eine Aktion, ob sie 1 Foto oder 400 umfasst. Fünf pro Woche, montags wieder aufgefüllt.</p>
+        <p>Jede davon zählt als eine Stapelaktion, ob sie 1 Foto oder 400 umfasst. Fünf pro Woche, montags wieder aufgefüllt.</p>
         <p>Sortieren und Überprüfen werden nie gezählt und nie begrenzt. Auch nicht das Stöbern in Szenen, der Zeitleiste oder das Lernen des Geschmacksprofils aus dem, was du behältst.</p>
       </div>
       <div class="rv prose">
         <span class="eyebrow">Was Premium bringt</span>
         <h2>Zwei Dinge. <span class="grad-text">Das ist die Liste.</span></h2>
-        <p><b>Unbegrenzte Aktionen.</b> Keine Wochenobergrenze.</p>
+        <p><b>Unbegrenzte Stapelaktionen.</b> Keine Wochenobergrenze.</p>
         <p><b>Studio.</b> Eigene Sortierungen und gespeicherte Profile — sieben Qualitätsachsen, bis zu drei Motive, das Balance-Rad. Kostenlose Nutzer können es öffnen und ansehen. <a href="/de/studio/">Was Studio macht →</a></p>
         <p>Jedes Werkzeug, jeder Filter und unbegrenztes Sortieren sind schon in der kostenlosen Version.</p>
       </div>
@@ -93,8 +93,8 @@ breadcrumb: Preise
     </div>
     <div class="faq-list rv">
       <details class="faq-item"><summary>Ist SpectraSort ein Abo?</summary><div class="faq-answer">Nein. Die kostenlose Version hat kein Enddatum, und Premium ist ein einmaliger Kauf. Nichts verlängert sich.</div></details>
-      <details class="faq-item"><summary>Gibt es eine Testversion?</summary><div class="faq-answer">Die kostenlose Version ist keine Testversion — sie läuft nicht ab. Unbegrenztes Sortieren mit jedem Werkzeug und Filter, plus fünf Aktionen pro Woche.</div></details>
-      <details class="faq-item"><summary>Was zählt als Aktion?</summary><div class="faq-answer">Teilen, als Favorit markieren, zu einem Album hinzufügen oder löschen. Jede zählt einmal, wenn sie abgeschlossen ist, egal wie viele Fotos sie umfasst. Fünf pro Woche, montags aufgefüllt. Sortieren und Überprüfen werden nie gezählt.</div></details>
+      <details class="faq-item"><summary>Gibt es eine Testversion?</summary><div class="faq-answer">Die kostenlose Version ist keine Testversion — sie läuft nicht ab. Unbegrenztes Sortieren mit jedem Werkzeug und Filter, plus fünf Stapelaktionen pro Woche.</div></details>
+      <details class="faq-item"><summary>Was zählt als Stapelaktion?</summary><div class="faq-answer">Teilen, als Favorit markieren, zu einem Album hinzufügen oder löschen. Jede zählt einmal, wenn sie abgeschlossen ist, ob sie 1 Foto oder 400 umfasst. Fünf pro Woche, montags aufgefüllt. Sortieren und Überprüfen werden nie gezählt.</div></details>
       <details class="faq-item"><summary>Warum einmal zahlen statt Abo?</summary><div class="faq-answer">Eine Fotoauswahl ist kein Dienst. Alles läuft auf deinem Telefon — es gibt keinen Server, kein Konto und keinen Speicher, der Monat für Monat bezahlt werden müsste. Also gibt es nichts weiterzugeben.</div></details>
       <details class="faq-item"><summary>Brauche ich ein Konto oder eine Karte, um anzufangen?</summary><div class="faq-answer">Nein. Lade die App und sortiere. Premium kaufst du über den App Store mit deiner Apple-ID, wie bei jeder App.</div></details>
       <details class="faq-item"><summary>Ich habe Premium in SpectraSort 2.x gekauft — bleibt es mir?</summary><div class="faq-answer">Ja. Derselbe Kauf, er wird automatisch übernommen. Wenn er auf einem neuen Telefon nicht auftaucht, tippe in den Einstellungen auf Käufe wiederherstellen.</div></details>

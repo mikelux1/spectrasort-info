@@ -16,12 +16,12 @@ breadcrumb: Sélecteur de photos IA pour iPhone
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
       </a>
-      <span class="hero-meta">Gratuit · iPhone · iOS 18.5+ · Mis à jour le 31 octobre 2026</span>
+      <span class="hero-meta">Gratuit · iPhone · iOS 18.5+ · Mis à jour le 1 décembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % sur l'appareil</b> — rien n'est envoyé</span>
-      <span class="chip"><b>Gratuit</b> 5 actions par semaine</span>
-      <span class="chip"><b>Un seul paiement</b> — actions illimitées</span>
+      <span class="chip"><b>Gratuit</b> — tri illimité &middot; 5 actions par lot/semaine</span>
+      <span class="chip"><b>Un seul paiement</b> — actions par lot illimitées</span>
     </div>
   </div>
 </section>
@@ -108,8 +108,8 @@ breadcrumb: Sélecteur de photos IA pour iPhone
   <div class="container" style="text-align:center;">
     <div class="rv">
       <span class="eyebrow">Tarifs</span>
-      <h2>Cinq actions gratuites par semaine. <span class="grad-text">Un seul paiement</span> pour l'illimité.</h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Cinq actions gratuites par semaine, pour toujours — sans compte, sans carte bancaire. Un seul paiement pour des actions illimitées. Sans abonnement. Jamais.</p>
+      <h2>Tri illimité, gratuit. <span class="grad-text">Un seul paiement</span> pour des actions par lot illimitées.</h2>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Triez et vérifiez gratuitement — cinq actions par lot par semaine (partager, favoris, album, supprimer). Un seul paiement débloque actions par lot illimitées, tris personnalisés et profils enregistrés.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Télécharger sur l'App Store
@@ -129,7 +129,7 @@ breadcrumb: Sélecteur de photos IA pour iPhone
       <details class="faq-item"><summary>En quoi est-ce différent de la recherche de photos ?</summary><div class="faq-answer">La recherche vous dit quelles photos correspondent : une requête « plage » renvoie les 87 photos de plage. Un sélecteur classe ces 87 et met les meilleures en tête. SpectraSort fait les deux ; chaque recherche revient classée. Voir <a href="/fr/ai-photo-picker-vs-photo-culling/">sélection vs tri de photos</a> pour le détail complet.</div></details>
       <details class="faq-item"><summary>SpectraSort envoie-t-il mes photos pour les sélectionner ?</summary><div class="faq-answer">Non. La recherche, le classement et le profil de goût tournent tous sur le Neural Engine de votre iPhone. Aucun envoi, aucun compte, aucun serveur SpectraSort sur le chemin.</div></details>
       <details class="faq-item"><summary>Va-t-il supprimer des photos tout seul ?</summary><div class="faq-answer">Non. Rien n'est appliqué tant que vous ne touchez pas, et les suppressions passent toujours par la boîte de confirmation de Photos, vers l'album Supprimés récemment d'iOS — récupérables pendant 30 jours, ou effacées dès que vous le videz.</div></details>
-      <details class="faq-item"><summary>Combien ça coûte ?</summary><div class="faq-answer">Cinq actions par semaine sont gratuites, pour toujours — ce n'est pas un essai. Un seul paiement pour des actions illimitées et tous les réglages de Studio. Sans abonnement.</div></details>
+      <details class="faq-item"><summary>Combien ça coûte ?</summary><div class="faq-answer">Le tri et la vérification sont gratuits et illimités pour toujours, avec cinq actions par lot par semaine — ce n'est pas un essai. Un seul paiement débloque les actions par lot illimitées, les réglages personnalisés (sept axes de qualité et jusqu'à trois sujets) et les profils enregistrés dans Studio. Sans abonnement.</div></details>
     </div>
   </div>
 </section>

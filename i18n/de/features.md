@@ -15,12 +15,12 @@ breadcrumb: Funktionen
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Im App Store laden
       </a>
-      <span class="hero-meta">Kostenlos &middot; iPhone &middot; iOS 18.5+ &middot; Aktualisiert am 31. Oktober 2026</span>
+      <span class="hero-meta">Kostenlos &middot; iPhone &middot; iOS 18.5+ &middot; Aktualisiert am 1. Dezember 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100 % auf dem Gerät</b> — nichts wird hochgeladen</span>
-      <span class="chip"><b>Kostenlos</b> 5 Aktionen pro Woche</span>
-      <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Aktionen</span>
+      <span class="chip"><b>Kostenlos</b> — unbegrenzt sortieren &middot; 5 Stapelaktionen/Woche</span>
+      <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Stapelaktionen</span>
     </div>
   </div>
 </section>
@@ -118,7 +118,7 @@ breadcrumb: Funktionen
           <tr><th>Preis</th><td>Kostenlos — dauerhaft, keine Testversion</td><td class="yes">Einmal zahlen<span class="sub">Kein Abo</span></td></tr>
           <tr><th>Sortierungen</th><td class="yes">Unbegrenzt</td><td class="yes">Unbegrenzt</td></tr>
           <tr><th>Sechs Werkzeuge, Entdecken, Filter</th><td class="yes">Alles enthalten</td><td class="yes">Alles enthalten</td></tr>
-          <tr><th>Aktionen — teilen, Favorit, zu Album hinzufügen, löschen</th><td>5 pro Woche — jede zählt einmal, egal wie viele Fotos; montags aufgefüllt</td><td class="yes">Unbegrenzt</td></tr>
+          <tr><th>Stapelaktionen — teilen, Favorit, zu Album hinzufügen, löschen</th><td>5 pro Woche — jede zählt einmal, egal wie viele Fotos; montags aufgefüllt</td><td class="yes">Unbegrenzt</td></tr>
           <tr><th>Studio</th><td>Öffnen und ansehen; Sortieren damit braucht Premium</td><td class="yes">Eigene Sortierungen und gespeicherte Profile: sieben Achsen, drei Motive, Balance-Rad</td></tr>
           <tr><th>Konto oder Karte zum Start</th><td class="yes">Keins</td><td>Kauf über die Apple-ID — wird auf einem neuen Telefon wiederhergestellt</td></tr>
         </tbody>
@@ -183,7 +183,7 @@ breadcrumb: Funktionen
     <div class="rv">
       <span class="eyebrow">Weiterlesen</span>
       <div class="related-grid">
-        <a href="/de/pricing/">Preise<span>Was eine Sortierung ist, was Premium bringt</span></a>
+        <a href="/de/pricing/">Preise<span>Was als Stapelaktion zählt und was Premium bringt</span></a>
         <a href="/de/changelog/">Neuigkeiten<span>Jede Version, die neueste zuerst</span></a>
         <a href="/de/studio/">Studio<span>Die manuellen Einstellungen im Detail</span></a>
       </div>

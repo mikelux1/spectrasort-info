@@ -81,7 +81,7 @@ breadcrumb: Studio
     <div class="rv">
       <span class="eyebrow">Preços</span>
       <h2>Incluído no Premium — <span class="grad-text">um único pagamento.</span></h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">As seis ferramentas de um toque são grátis, com cinco ações grátis por semana. O Studio faz parte do Premium: classificações personalizadas e perfis salvos, além de ações ilimitadas — um único pagamento, sem assinatura.</p>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Classifique e revise grátis — cinco ações em lote por semana (compartilhar, favoritar, álbum, apagar). Um único pagamento libera ações em lote ilimitadas, classificações personalizadas e perfis salvos.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Baixar na App Store
       </a>
@@ -101,7 +101,7 @@ breadcrumb: Studio
       <details class="faq-item"><summary>Personalizar altera meu perfil Seu gosto?</summary><div class="faq-answer">Não. Personalizar cria uma cópia Personalizada; o perfil aprendido permanece intacto e continua aprendendo. Você pode redefini-lo ou recriá-lo nos Ajustes quando quiser.</div></details>
       <details class="faq-item"><summary>Dá para classificar por assunto e qualidade na mesma classificação?</summary><div class="faq-answer">Sim — é para isso que serve a roda de equilíbrio. Gire-a para Assuntos e uma boa foto da coisa certa vence; gire-a para Qualidade e o quadro mais nítido e mais bem composto vence, mostre ele o que mostrar.</div></details>
       <details class="faq-item"><summary>Um perfil do Studio vale para Duplicatas e classificações por lugar?</summary><div class="faq-answer">Sim. O perfil que você seleciona comanda cada classificação, então a escolhida de uma pilha ou a melhor foto de uma cidade é julgada pelos seus critérios. A grade de Revisão nomeia o perfil que fez a classificação.</div></details>
-      <details class="faq-item"><summary>O Studio é grátis?</summary><div class="faq-answer">O Studio faz parte do Premium — um único pagamento, sem assinatura. Você pode abri-lo no plano grátis e olhar; classificações personalizadas e perfis salvos exigem Premium. As seis ferramentas de um toque continuam grátis, com cinco ações grátis por semana.</div></details>
+      <details class="faq-item"><summary>O Studio é grátis?</summary><div class="faq-answer">O Studio faz parte do Premium — um único pagamento, sem assinatura. Você pode abri-lo no plano grátis e olhar; classificações personalizadas e perfis salvos exigem Premium. As seis ferramentas de um toque continuam grátis, com cinco ações em lote grátis por semana.</div></details>
     </div>
   </div>
 </section>

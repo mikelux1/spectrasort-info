@@ -81,7 +81,7 @@ breadcrumb: Studio
     <div class="rv">
       <span class="eyebrow">Precios</span>
       <h2>Incluido con Premium: <span class="grad-text">un solo pago.</span></h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Las seis herramientas de un toque son gratis, con cinco acciones gratuitas a la semana. Studio forma parte de Premium: ordenaciones personalizadas y perfiles guardados, además de acciones ilimitadas. Una sola compra, sin suscripción.</p>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Ordena y revisa gratis — cinco acciones en lote a la semana (compartir, favorito, álbum, eliminar). Un solo pago desbloquea acciones en lote ilimitadas, ordenaciones personalizadas y perfiles guardados.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Descargar en el App Store
       </a>
@@ -101,7 +101,7 @@ breadcrumb: Studio
       <details class="faq-item"><summary>¿Personalizar cambia mi perfil de gustos?</summary><div class="faq-answer">No. Al personalizar se crea una copia a medida; el perfil aprendido sigue intacto y sigue aprendiendo. Puedes restablecerlo o reconstruirlo desde Ajustes cuando quieras.</div></details>
       <details class="faq-item"><summary>¿Puedo ordenar por sujeto y por calidad en la misma ordenación?</summary><div class="faq-answer">Sí: para eso está la rueda de equilibrio. Gírala hacia Sujetos y gana una buena foto de lo correcto; gírala hacia Calidad y gana la toma más nítida y mejor compuesta, sea lo que sea que muestre.</div></details>
       <details class="faq-item"><summary>¿Un perfil de Studio se aplica a Duplicados y a las ordenaciones por lugar?</summary><div class="faq-answer">Sí. El perfil que elijas gobierna todas las ordenaciones, así que la que se queda en una pila o la mejor foto de una ciudad se juzga con tus criterios. La cuadrícula de revisión indica el perfil que hizo la ordenación.</div></details>
-      <details class="faq-item"><summary>¿Studio es gratis?</summary><div class="faq-answer">Studio forma parte de Premium: un solo pago, sin suscripción. Puedes abrirlo en la versión gratuita y verlo; las ordenaciones personalizadas y los perfiles guardados requieren Premium. Las seis herramientas de un toque siguen siendo gratis, con cinco acciones gratuitas a la semana.</div></details>
+      <details class="faq-item"><summary>¿Studio es gratis?</summary><div class="faq-answer">Studio forma parte de Premium: un solo pago, sin suscripción. Puedes abrirlo en la versión gratuita y verlo; las ordenaciones personalizadas y los perfiles guardados requieren Premium. Las seis herramientas de un toque siguen siendo gratis, con cinco acciones en lote gratuitas a la semana.</div></details>
     </div>
   </div>
 </section>

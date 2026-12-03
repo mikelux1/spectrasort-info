@@ -22,7 +22,7 @@ I18N = ROOT / 'i18n'
 BASE = 'https://spectrasort.app'
 APP_ID = '6757512134'
 APP_SLUG = 'spectrasort-ai-photo-picker'
-DATE = '2026-10-31'
+DATE = '2026-12-01'
 
 # English slug -> output path. `home` is the only one without a slug segment.
 PAGES = [
@@ -235,7 +235,7 @@ def build_head(lang, cfg, slug, meta):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261101">
+<link rel="stylesheet" href="/assets/site.css?v=20261201">
 {style}</head>'''
 
 
@@ -291,7 +291,7 @@ def build_footer(lang, cfg, slug):
     </div>
     <div class="foot-meta">
       <div>&copy; 2026 Mike Lu &middot; SpectraSort &middot; {f['updated']}</div>
-      <div><a href="/privacy">{f['privacy']}</a><a href="/terms">{f['terms']}</a><a href="mailto:spectrasortapp@gmail.com">{f['support']}</a></div>
+      <div><a href="/privacy.html">{f['privacy']}</a><a href="/terms.html">{f['terms']}</a><a href="mailto:support@spectrasort.app">{f['support']}</a></div>
     </div>
     <div class="also-in">{f['alsoIn']}:
       {also}

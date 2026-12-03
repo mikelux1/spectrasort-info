@@ -81,7 +81,7 @@ breadcrumb: Studio
     <div class="rv">
       <span class="eyebrow">Prezzi</span>
       <h2>Incluso in Premium — <span class="grad-text">un solo pagamento.</span></h2>
-      <p class="lead" style="max-width:620px;margin:16px auto 28px;">I sei strumenti con un tocco sono gratis, con cinque azioni gratuite a settimana. Studio fa parte di Premium: ordinamenti personalizzati e profili salvati, più azioni illimitate — un solo pagamento, nessun abbonamento. Il prezzo locale è indicato sull'App Store.</p>
+      <p class="lead" style="max-width:620px;margin:16px auto 28px;">Ordina e rivedi gratis — cinque azioni multiple a settimana (condividi, preferiti, album, elimina). Un solo pagamento sblocca azioni multiple illimitate, ordinamenti personalizzati e profili salvati.</p>
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Scarica sull'App Store
       </a>
@@ -101,7 +101,7 @@ breadcrumb: Studio
       <details class="faq-item"><summary>Personalizzare cambia il mio profilo Il tuo gusto?</summary><div class="faq-answer">No. Personalizzare crea una copia personalizzata; il profilo appreso resta intatto e continua a imparare. Puoi azzerarlo o ricostruirlo dalle Impostazioni quando vuoi.</div></details>
       <details class="faq-item"><summary>Posso ordinare per soggetto e per qualità nello stesso ordinamento?</summary><div class="faq-answer">Sì — è a questo che serve la rotella di equilibrio. Girala verso Soggetti e vince una buona foto della cosa giusta; girala verso Qualità e vince lo scatto più nitido e meglio composto, qualunque cosa mostri.</div></details>
       <details class="faq-item"><summary>Un profilo di Studio vale anche per Duplicati e per gli ordinamenti per luogo?</summary><div class="faq-answer">Sì. Il profilo che selezioni guida ogni ordinamento, quindi la foto da tenere in una pila o lo scatto migliore di una città viene giudicato secondo i tuoi criteri. La griglia di revisione indica il profilo che ha ordinato.</div></details>
-      <details class="faq-item"><summary>Studio è gratis?</summary><div class="faq-answer">Studio fa parte di Premium — un solo pagamento, nessun abbonamento. Con la versione gratis puoi aprirlo e guardare; ordinamenti personalizzati e profili salvati richiedono Premium. I sei strumenti con un tocco restano gratis, con cinque azioni gratuite a settimana.</div></details>
+      <details class="faq-item"><summary>Studio è gratis?</summary><div class="faq-answer">Studio fa parte di Premium — un solo pagamento, nessun abbonamento. Con la versione gratis puoi aprirlo e guardare; ordinamenti personalizzati e profili salvati richiedono Premium. I sei strumenti con un tocco restano gratis, con cinque azioni multiple gratuite a settimana.</div></details>
     </div>
   </div>
 </section>

@@ -18,12 +18,12 @@ ogDescription: Eine KI-Fotoauswahl zum Aussortieren, die deine Mediathek nach Qu
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
             Im App Store laden
           </a>
-          <span class="hero-meta">Kostenlos · iPhone · iOS 18.5+<br>Aktualisiert am 31. Oktober 2026</span>
+          <span class="hero-meta">Kostenlos · iPhone · iOS 18.5+<br>Aktualisiert am 1. Dezember 2026</span>
         </div>
         <div class="trust-chips">
           <span class="chip"><b>100 % auf dem Gerät</b> — nichts wird hochgeladen</span>
-          <span class="chip"><b>Kostenlos</b> 5 Aktionen pro Woche</span>
-          <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Aktionen</span>
+          <span class="chip"><b>Kostenlos</b> — unbegrenzt sortieren &middot; 5 Stapelaktionen/Woche</span>
+          <span class="chip"><b>Einmal zahlen</b> — unbegrenzte Stapelaktionen</span>
         </div>
       </div>
       <div class="hero-shot rv in">
@@ -309,12 +309,12 @@ ogDescription: Eine KI-Fotoauswahl zum Aussortieren, die deine Mediathek nach Qu
 <section id="pricing" class="rise">
   <div class="container pricing-hero rv">
     <span class="eyebrow">Preise</span>
-    <h2>Fünf kostenlose Aktionen pro Woche. <span class="grad-text">Einmal zahlen</span> für unbegrenzt.</h2>
+    <h2>Unbegrenzt sortieren, kostenlos. <span class="grad-text">Einmal zahlen</span> für unbegrenzte Stapelaktionen.</h2>
     <div class="plan-panel">
       <div class="plan-cols">
         <div class="plan-col">
           <span class="plan">Kostenlos</span>
-          <div class="amount">5 Aktionen pro Woche</div>
+          <div class="amount">5 Stapelaktionen pro Woche</div>
           <ul>
             <li><b>Unbegrenzt sortieren</b> — alle sechs Werkzeuge, Entdecken, jeder Filter</li>
             <li>Teilen, Favorit, zu Album hinzufügen, löschen — jede zählt einmal</li>
@@ -326,7 +326,7 @@ ogDescription: Eine KI-Fotoauswahl zum Aussortieren, die deine Mediathek nach Qu
           <span class="plan">Premium</span>
           <div class="amount"><span class="grad-text">Einmal zahlen</span></div>
           <ul>
-            <li><b>Unbegrenzte Aktionen</b></li>
+            <li><b>Unbegrenzte Stapelaktionen</b></li>
             <li>Studios volle Kontrolle — sieben Qualitätsachsen, das Balance-Rad, gespeicherte Profile</li>
             <li>Ein Kauf, an dein Apple-Konto gebunden — wird auf einem neuen Telefon wiederhergestellt</li>
             <li><b>Kein Abo. Niemals.</b></li>
@@ -339,7 +339,7 @@ ogDescription: Eine KI-Fotoauswahl zum Aussortieren, die deine Mediathek nach Qu
           Kostenlos laden
         </a>
         <p class="plan-note">iPhone · iOS 18.5+ · Jederzeit in der App auf Premium upgraden.</p>
-        <p class="plan-note"><a class="learn-more" href="/de/pricing/">Was als Aktion zählt und was Premium bringt <span aria-hidden="true">&rsaquo;</span></a></p>
+        <p class="plan-note"><a class="learn-more" href="/de/pricing/">Was als Stapelaktion zählt und was Premium bringt <span aria-hidden="true">&rsaquo;</span></a></p>
       </div>
     </div>
   </div>
@@ -356,7 +356,7 @@ ogDescription: Eine KI-Fotoauswahl zum Aussortieren, die deine Mediathek nach Qu
       <details class="faq-item"><summary>Nutzt SpectraSort meine Fotos, um KI zu trainieren?</summary><div class="faq-answer">Nein. Nichts wird hochgeladen, also gibt es nichts, womit trainiert werden könnte. Alles passiert auf deinem iPhone, und der Entwickler sieht deine Fotos nie.</div></details>
       <details class="faq-item"><summary>Wie unterscheidet sich das von Apple Fotos oder Google Fotos?</summary><div class="faq-answer">Die sind zum Ansehen und Aufbewahren gebaut. SpectraSort ist zum Auswählen gebaut — es sortiert, was es findet, nach dem, wonach du gefragt hast oder was es über deinen Geschmack gelernt hat, und gibt dir dann einen Ablauf zum Überprüfen. Und es ist zu 100 % lokal: Nichts über deine Mediathek verlässt das Telefon.</div></details>
       <details class="faq-item"><summary>Wie schnell ist es?</summary><div class="faq-answer">Nahezu sofort, sobald der Index auf dem Gerät steht — auch über Tausende Fotos. Der Index entsteht bei der ersten Sortierung, mit bis zu 100 Fotos pro Sekunde auf neueren iPhones, und bleibt automatisch aktuell, wenn neue Fotos dazukommen.</div></details>
-      <details class="faq-item"><summary>Was ist kostenlos, und was schaltet Premium frei?</summary><div class="faq-answer">Fünf Aktionen pro Woche sind für alle kostenlos, dauerhaft — teilen, Favorit, zu Album hinzufügen oder löschen. Jede zählt einmal, egal wie viele Fotos sie umfasst, und der Zähler füllt sich montags wieder auf. Sortieren und Überprüfen sind kostenlos und unbegrenzt. Einmal zahlen für unbegrenzte Aktionen plus Studio (Qualitätsachsen, das Balance-Rad, gespeicherte Profile). Kein Abo.</div></details>
+      <details class="faq-item"><summary>Was ist kostenlos, und was schaltet Premium frei?</summary><div class="faq-answer">Sortieren und Überprüfen sind dauerhaft kostenlos und unbegrenzt, plus fünf Stapelaktionen pro Woche — teilen, Favorit, zu Album hinzufügen oder löschen. Jede zählt einmal, egal wie viele Fotos sie umfasst, und der Zähler füllt sich montags wieder auf. Einmal zahlen für unbegrenzte Stapelaktionen, eigene Sortierungen (sieben Qualitätsachsen, Balance-Rad) und gespeicherte Profile in Studio. Kein Abo.</div></details>
       <details class="faq-item"><summary>Schafft es Speicherplatz?</summary><div class="faq-answer">Es löscht die Fotos, die du ihm nennst, über den Löschvorgang von iOS: Sie landen in <b>Zuletzt gelöscht</b>, und der Speicher ist zurück, sobald du dieses Album leerst — oder automatisch nach 30 Tagen. SpectraSort berührt nur deine Fotomediathek, nie den Rest deines Telefons.</div></details>
       <details class="faq-item"><summary>Was ist das Profil Dein Geschmack?</summary><div class="faq-answer">Ein persönliches Profil, das mit deiner Nutzung entsteht — gebaut aus den Fotos, die du behältst, und denen, die du verwirfst, alles auf deinem Gerät. Wenn es genug gelernt hat, sortiert es nach deinen eigenen Vorlieben. Forme es in Studio oder setze es jederzeit zurück und baue es neu auf. Es verlässt dein Telefon nie.</div></details>
       <details class="faq-item"><summary>Ich habe Premium in SpectraSort 2.x gekauft — bleibt es mir?</summary><div class="faq-answer">Ja — derselbe Kauf, er wird automatisch übernommen. Wenn er auf einem neuen Telefon nicht auftaucht, tippe in den Einstellungen auf Käufe wiederherstellen.</div></details>

@@ -15,12 +15,12 @@ breadcrumb: Funzioni
       <a class="cta" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>
         Scarica sull'App Store
       </a>
-      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Aggiornato il 31 ottobre 2026</span>
+      <span class="hero-meta">Gratis &middot; iPhone &middot; iOS 18.5+ &middot; Aggiornato il 1 dicembre 2026</span>
     </div>
     <div class="trust-chips">
       <span class="chip"><b>100% sul dispositivo</b> — niente viene caricato</span>
-      <span class="chip"><b>Gratis</b> 5 azioni a settimana</span>
-      <span class="chip"><b>Un solo pagamento</b> — azioni illimitate</span>
+      <span class="chip"><b>Gratis</b> — ordinamento illimitato &middot; 5 azioni multiple/settimana</span>
+      <span class="chip"><b>Un solo pagamento</b> — azioni multiple illimitate</span>
     </div>
   </div>
 </section>
@@ -118,7 +118,7 @@ breadcrumb: Funzioni
           <tr><th>Prezzo</th><td>Gratis — per sempre, non è una prova</td><td class="yes">Un solo pagamento<span class="sub">Nessun abbonamento</span></td></tr>
           <tr><th>Ordinamenti</th><td class="yes">Illimitati</td><td class="yes">Illimitati</td></tr>
           <tr><th>Sei strumenti, Scopri, filtri</th><td class="yes">Tutti inclusi</td><td class="yes">Tutti inclusi</td></tr>
-          <tr><th>Azioni — condividi, aggiungi ai preferiti, aggiungi a un album, elimina</th><td>5 a settimana — ognuna conta una volta, quante foto copra non importa; ricarica il lunedì</td><td class="yes">Illimitate</td></tr>
+          <tr><th>Azioni multiple — condividi, aggiungi ai preferiti, aggiungi a un album, elimina</th><td>5 a settimana — ognuna conta una volta, quante foto copra non importa; ricarica il lunedì</td><td class="yes">Illimitate</td></tr>
           <tr><th>Studio</th><td>Puoi aprirlo e guardare; per ordinare da lì serve Premium</td><td class="yes">Ordinamenti personalizzati e profili salvati: sette assi, tre soggetti, rotella di equilibrio</td></tr>
           <tr><th>Account o carta per iniziare</th><td class="yes">Nessuno</td><td>Acquisto con Apple ID — si ripristina su un telefono nuovo</td></tr>
         </tbody>
@@ -183,7 +183,7 @@ breadcrumb: Funzioni
     <div class="rv">
       <span class="eyebrow">Continua a leggere</span>
       <div class="related-grid">
-        <a href="/it/pricing/">Prezzi<span>Cos'è un ordinamento, cosa aggiunge Premium</span></a>
+        <a href="/it/pricing/">Prezzi<span>Cosa conta come azione multipla, cosa aggiunge Premium</span></a>
         <a href="/it/changelog/">Novità<span>Ogni versione, dalla più recente</span></a>
         <a href="/it/studio/">Studio<span>I controlli manuali in dettaglio</span></a>
       </div>

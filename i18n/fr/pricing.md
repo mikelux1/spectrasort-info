@@ -1,16 +1,16 @@
 ---
-title: Tarifs SpectraSort — 5 actions gratuites par semaine, un seul paiement
-description: SpectraSort comprend cinq actions gratuites par semaine, pour toujours. Un seul paiement débloque les actions illimitées et tous les réglages de Studio. Sans abonnement, sans compte, sans carte bancaire pour commencer.
-ogTitle: Tarifs SpectraSort — 5 actions gratuites par semaine, un seul paiement
-ogDescription: Cinq actions gratuites par semaine, pour toujours. Un seul paiement pour les actions illimitées et tous les réglages de Studio. Sans abonnement.
+title: Tarifs SpectraSort — Tri illimité, 5 actions par lot/semaine, un seul paiement
+description: Tri illimité gratuit pour toujours, plus cinq actions par lot par semaine. Un seul paiement débloque les actions par lot illimitées, les tris personnalisés et les profils enregistrés dans Studio. Sans abonnement, sans compte, sans carte.
+ogTitle: Tarifs SpectraSort — Tri illimité, 5 actions par lot/semaine, un seul paiement
+ogDescription: Tri illimité gratuit, plus cinq actions par lot par semaine. Un seul paiement pour les actions par lot illimitées, les tris personnalisés et les profils enregistrés dans Studio. Sans abonnement.
 breadcrumb: Tarifs
 ---
 
 <section class="page-hero">
   <div class="container">
     <div class="crumbs"><a href="/fr/">SpectraSort</a><span class="sep">&#8250;</span>Tarifs</div>
-    <h1>Cinq actions gratuites par semaine. <span class="grad-text">Un seul paiement</span> pour l'illimité.</h1>
-    <p class="lead">SpectraSort est un sélecteur de photos IA embarqué pour iPhone qui classe votre pellicule selon la qualité et vos goûts. Il trie aussi, supprime les doublons et nettoie. Un seul paiement, sans abonnement. Cinq actions par semaine sont gratuites, pour toujours — pas un essai. Un seul paiement pour les actions illimitées et Studio. Il n'y a pas d'abonnement parce qu'il n'y a rien à quoi s'abonner : pas de serveur, pas de compte, rien de vous stocké ailleurs que sur votre téléphone.</p>
+    <h1>Tri illimité, gratuit. <span class="grad-text">Un seul paiement</span> pour des actions par lot illimitées.</h1>
+    <p class="lead">SpectraSort est un sélecteur de photos IA embarqué pour iPhone qui classe votre pellicule selon la qualité et vos goûts. Il trie aussi, supprime les doublons et nettoie. Le tri est illimité et cinq actions par lot par semaine sont gratuites, pour toujours — pas un essai. Un seul paiement débloque les actions par lot illimitées, les tris personnalisés et les profils enregistrés dans Studio. Il n'y a pas d'abonnement parce qu'il n'y a rien à quoi s'abonner : pas de serveur, pas de compte, rien de vous stocké ailleurs que sur votre téléphone.</p>
     <div class="trust-chips">
       <span class="chip"><b>Aucun compte</b> pour commencer</span>
       <span class="chip"><b>Aucune carte</b> pour commencer</span>
@@ -25,7 +25,7 @@ breadcrumb: Tarifs
       <div class="plan-cols">
         <div class="plan-col">
           <span class="plan">Gratuit</span>
-          <div class="amount">5 actions par semaine</div>
+          <div class="amount">5 actions par lot par semaine</div>
           <ul>
             <li><b>Tri illimité</b> — les six outils, Découvrir, tous les filtres</li>
             <li>Partager, ajouter aux favoris, ajouter à un album, supprimer — chacune compte une fois</li>
@@ -37,8 +37,8 @@ breadcrumb: Tarifs
           <span class="plan">Premium</span>
           <div class="amount"><span class="grad-text">Un seul paiement</span></div>
           <ul>
-            <li><b>Actions illimitées</b></li>
-            <li>Studio — tris personnalisés et profils enregistrés : sept axes de qualité, jusqu'à trois sujets, la molette d'équilibre</li>
+            <li><b>Actions par lot illimitées</b></li>
+            <li>Tris personnalisés et profils enregistrés dans Studio — sept axes de qualité, jusqu'à trois sujets, la molette d'équilibre</li>
             <li>Un achat lié à votre compte Apple — à restaurer sur un nouveau téléphone</li>
             <li><b>Pas d'abonnement. Jamais.</b></li>
           </ul>
@@ -67,7 +67,7 @@ breadcrumb: Tarifs
       <div class="rv prose">
         <span class="eyebrow">Ce que Premium ajoute</span>
         <h2>Deux choses. <span class="grad-text">C'est tout.</span></h2>
-        <p><b>Actions illimitées.</b> Aucun plafond hebdomadaire.</p>
+        <p><b>Actions par lot illimitées.</b> Aucun plafond hebdomadaire.</p>
         <p><b>Studio.</b> Tris personnalisés et profils enregistrés — sept axes de qualité, jusqu'à trois sujets, la molette d'équilibre. Les utilisateurs gratuits peuvent l'ouvrir et regarder. <a href="/fr/studio/">Ce que fait Studio →</a></p>
         <p>Tous les outils, tous les filtres et le tri illimité sont déjà dans l'offre gratuite.</p>
       </div>
@@ -93,8 +93,8 @@ breadcrumb: Tarifs
     </div>
     <div class="faq-list rv">
       <details class="faq-item"><summary>SpectraSort est-il un abonnement ?</summary><div class="faq-answer">Non. L'offre gratuite n'a pas de date de fin, et Premium est un achat unique. Rien ne se renouvelle.</div></details>
-      <details class="faq-item"><summary>Y a-t-il un essai gratuit ?</summary><div class="faq-answer">L'offre gratuite n'est pas un essai — elle n'expire pas. Tri illimité avec tous les outils et tous les filtres, plus cinq actions par semaine.</div></details>
-      <details class="faq-item"><summary>Qu'est-ce qui compte comme une action ?</summary><div class="faq-answer">Un partage, un ajout aux favoris, un ajout à un album ou une suppression. Chacune compte une fois, au moment où elle aboutit, quel que soit le nombre de photos concernées. Cinq par semaine, rechargées le lundi. Le tri et la vérification ne sont jamais comptés.</div></details>
+      <details class="faq-item"><summary>Y a-t-il un essai gratuit ?</summary><div class="faq-answer">L'offre gratuite n'est pas un essai — elle n'expire pas. Tri illimité avec tous les outils et tous les filtres, plus cinq actions par lot par semaine.</div></details>
+      <details class="faq-item"><summary>Qu'est-ce qui compte comme une action par lot ?</summary><div class="faq-answer">Un partage, un ajout aux favoris, un ajout à un album ou une suppression. Chacune compte une fois, au moment où elle aboutit, qu'elle couvre 1 photo ou 400. Cinq par semaine, rechargées le lundi. Le tri et la vérification ne sont jamais comptés.</div></details>
       <details class="faq-item"><summary>Pourquoi un paiement unique plutôt qu'un abonnement ?</summary><div class="faq-answer">Un sélecteur de photos n'est pas un service. Tout tourne sur votre téléphone — pas de serveur, pas de compte, pas de stockage à payer mois après mois, donc aucun coût à répercuter.</div></details>
       <details class="faq-item"><summary>Faut-il un compte ou une carte pour commencer ?</summary><div class="faq-answer">Non. Téléchargez et triez. Premium s'achète via l'App Store avec votre identifiant Apple, comme n'importe quelle app.</div></details>
       <details class="faq-item"><summary>J'ai acheté Premium dans SpectraSort 2.x — est-ce que je le garde ?</summary><div class="faq-answer">Oui. Même achat, repris automatiquement. S'il n'apparaît pas sur un nouveau téléphone, touchez Restaurer les achats dans les Réglages.</div></details>
