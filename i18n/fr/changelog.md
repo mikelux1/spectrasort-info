@@ -88,7 +88,7 @@ breadcrumb: Nouveautés
       <h2>2.2 <span class="when">juin 2026</span></h2>
       <p>Deux grandes nouveautés : chercher dans votre photothèque en prenant une photo pour exemple, et écarter des rafales entières d'un seul balayage.</p>
       <h3>Recherche par image</h3>
-      <p>Retrouvez d'autres clichés comme celui que vous avez déjà. Choisissez une photo comme exemple et SpectraSort classe votre photothèque par ressemblance visuelle — les plus proches remontent en haut. Il compare les photos sur l'appareil avec CLIP ; rien n'est envoyé.</p>
+      <p>Retrouvez d'autres clichés comme celui que vous avez déjà. Choisissez une photo comme exemple et SpectraSort classe votre photothèque par ressemblance visuelle — les plus proches remontent en haut. Il compare les photos sur l'appareil avec un modèle local ; rien n'est envoyé.</p>
       <h3>Empilement</h3>
       <p>Après un tri, les rafales et les quasi-doublons se regroupent en piles dans la grille de vérification. L'image la plus nette et la mieux exposée devient la couverture. Balayez une pile entière vers la droite pour garder cette image et écarter le reste d'un seul geste — récupérable depuis Supprimés récemment. Choisissez ce qui se regroupe — doublons, rafales ou clichés similaires — dans les options d'empilement.</p>
       <h3>Ignorer des albums</h3>

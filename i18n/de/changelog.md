@@ -88,7 +88,7 @@ breadcrumb: Neuigkeiten
       <h2>2.2 <span class="when">Juni 2026</span></h2>
       <p>Zwei große Neuerungen: Suche deine Mediathek mit einem Foto als Beispiel, und räume ganze Serien mit einem einzigen Wischen auf.</p>
       <h3>Bildsuche</h3>
-      <p>Finde mehr Aufnahmen wie eine, die du schon hast. Wähle ein Foto als Beispiel, und SpectraSort sortiert deine Mediathek nach visueller Ähnlichkeit — die nächsten Treffer steigen nach oben. Der Vergleich läuft auf dem Gerät mit CLIP; nichts wird hochgeladen.</p>
+      <p>Finde mehr Aufnahmen wie eine, die du schon hast. Wähle ein Foto als Beispiel, und SpectraSort sortiert deine Mediathek nach visueller Ähnlichkeit — die nächsten Treffer steigen nach oben. Der Vergleich läuft auf dem Gerät mit einem lokalen Modell; nichts wird hochgeladen.</p>
       <h3>Stapel</h3>
       <p>Nach einer Sortierung gruppieren sich Serien und fast identische Fotos im Überprüfungsraster zu Stapeln. Das schärfste, am besten belichtete Bild wird das Cover. Wische einen ganzen Stapel nach rechts, um dieses Bild zu behalten und den Rest in einer Bewegung zu verwerfen — wiederherstellbar aus Zuletzt gelöscht. Was zusammengehört — Duplikate, Serien oder ähnliche Aufnahmen — wählst du in den Stapel-Optionen.</p>
       <h3>Alben überspringen</h3>
