@@ -119,14 +119,13 @@ def faq_items(main_html):
 
 
 def lang_menu(lang, cfg, slug):
-    """One globe control for all six website languages, plus the 中文 site."""
+    """One globe control for all six website languages."""
     codes = {'en': 'EN', 'fr': 'FR', 'de': 'DE', 'it': 'IT', 'es': 'ES', 'pt': 'PT'}
     rows = []
     for code, label, prefix, tag in LANGS:
         href = '/' + (prefix + '/' if prefix else '') + (slug + '/' if slug else '')
         cur = ' aria-current="page"' if code == lang else ''
         rows.append(f'        <a href="{href}" hreflang="{tag}" lang="{tag}"{cur}>{label}</a>')
-    rows.append('        <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>')
     return f'''    <details class="lang-menu">
       <summary aria-label="{esc(cfg['footer']['language'])}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.7-3.8 9s1.3 6.4 3.8 9"/></svg>
         {codes[lang]}
@@ -148,8 +147,6 @@ def build_head(lang, cfg, slug, meta):
     alts = []
     for code, label, pref, tag in LANGS:
         alts.append(f'<link rel="alternate" hreflang="{tag}" href="{page_url(pref, slug)}">')
-    if slug == '':
-        alts.append('<link rel="alternate" hreflang="zh-Hans" href="https://spectrasort.app/zh/">')
     alts.append(f'<link rel="alternate" hreflang="x-default" href="{page_url("", slug)}">')
 
     blocks = []

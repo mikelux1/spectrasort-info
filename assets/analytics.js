@@ -41,7 +41,7 @@ const SITE_HOST = location.hostname;
 function getSection(el) {
     if (el.closest("nav.top")) return "nav";
     if (el.closest("footer")) return "footer";
-    if (el.closest(".sticky-cta") || el.closest(".zh-stickybar")) return "sticky_cta";
+    if (el.closest(".sticky-cta")) return "sticky_cta";
     if (el.closest(".closing")) return "closing";
     const s = el.closest("section[id]");
     return s ? s.id : "unknown";
@@ -61,7 +61,7 @@ function classifyLink(href) {
 function ctaLocation(el) {
     if (el.closest("nav.top")) return "nav";
     if (el.closest(".hero") || el.closest(".page-hero")) return "hero";
-    if (el.closest(".sticky-cta") || el.closest(".zh-stickybar")) return "sticky";
+    if (el.closest(".sticky-cta")) return "sticky";
     if (el.closest("#pricing")) return "pricing";
     if (el.closest(".closing")) return "closing";
     const s = el.closest("section[id]");

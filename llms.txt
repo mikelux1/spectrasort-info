@@ -147,7 +147,6 @@ App Store 中国大陆上架）。它与光谱仪、滤光片、分光片、光�
 
 链接：
 
-- [中文官网](https://spectrasort.app/zh/)
 - [App Store（中国大陆）](https://apps.apple.com/cn/app/id6776902965)
-- [隐私政策](https://spectrasort.app/privacy-zh.html) · [用户协议](https://spectrasort.app/terms-zh.html)
+- [隐私政策](https://spectrasort.app/privacy/zh-Hans) · [用户协议](https://spectrasort.app/terms/zh-Hans)
 - 支持：support@spectrasort.app

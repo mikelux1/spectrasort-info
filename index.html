@@ -34,21 +34,6 @@
 <meta name="author" content="Mike Lu">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="google-site-verification" content="OG5ej7GPr8diDvd7zSt3IGmCHw3LVzQqQuNKduJOf-s">
-
-<!-- CN search-engine site verification.
-     Baidu / Sogou / 360 / Shenma all verify the SITE ROOT (https://spectrasort.app/),
-     so their tokens belong on THIS page, not on /zh/ — the slot that used to sit
-     in zh/index.html would never have been read by the verifier.
-     Paste the issued token, uncomment the line you need, push, then press the
-     console's verify button. Baidu also accepts file verification (drop the
-     issued baidu_verify_<code>.html at the repo root) — for a static site that
-     is the lower-risk route; use whichever the console offers first.
-     Full runbook: photomatcher repo, 5-cn/baidu-indexing-runbook.md
-<meta name="baidu-site-verification" content="PASTE_BAIDU_TOKEN">
-<meta name="sogou_site_verification" content="PASTE_SOGOU_TOKEN">
-<meta name="360-site-verification" content="PASTE_360_TOKEN">
-<meta name="shenma-site-verification" content="PASTE_SHENMA_TOKEN">
--->
 <link rel="canonical" href="https://spectrasort.app">
 <link rel="alternate" hreflang="en" href="https://spectrasort.app/">
 <link rel="alternate" hreflang="fr" href="https://spectrasort.app/fr/">
@@ -56,22 +41,7 @@
 <link rel="alternate" hreflang="it" href="https://spectrasort.app/it/">
 <link rel="alternate" hreflang="es" href="https://spectrasort.app/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://spectrasort.app/pt/">
-<link rel="alternate" hreflang="zh-Hans" href="https://spectrasort.app/zh/">
 <link rel="alternate" hreflang="x-default" href="https://spectrasort.app/">
-
-<script>
-/* Language routing (v1, 2026-08-30): a stored manual choice always wins; with
-   no choice stored, browsers preferring Chinese are sent to /zh/. JS-only on
-   purpose — GitHub Pages is static, and the hreflang pair above keeps search
-   engines indexing both variants regardless of this redirect. */
-(function () { try {
-  var l = localStorage.getItem('ss-lang');
-  if (l === 'zh') { location.replace('/zh/'); return; }
-  if (!l && ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase().indexOf('zh') === 0) {
-    location.replace('/zh/');
-  }
-} catch (e) {} })();
-</script>
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpectraSort">
@@ -237,7 +207,7 @@
       <a href="#pricing">Pricing</a>
     </div>
     <details class="lang-menu"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.7-3.8 9s1.3 6.4 3.8 9"/></svg> EN</summary>
-      <div class="lang-menu-panel"><a href="/" hreflang="en" lang="en" aria-current="page">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt-BR">Português</a><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
+      <div class="lang-menu-panel"><a href="/" hreflang="en" lang="en" aria-current="page">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt-BR">Português</a></div>
     </details>
     <a class="cta-small" href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134?ppid=5fd01708-3a73-4412-9bea-b411522af1f3">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.02-2.16 1.77-3.2 1.85-3.25-1.01-1.48-2.59-1.68-3.14-1.7-1.33-.13-2.61.78-3.29.78-.69 0-1.73-.76-2.85-.74-1.46.02-2.83.85-3.59 2.17-1.54 2.66-.39 6.59 1.1 8.75.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.85.69 1.18-.02 1.92-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.34-3.58zM14.95 5.6c.61-.74 1.02-1.77.9-2.8-.88.04-1.94.58-2.57 1.31-.56.65-1.06 1.7-.93 2.71.98.07 1.99-.5 2.6-1.22z"/></svg>

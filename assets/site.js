@@ -180,15 +180,5 @@
         Array.prototype.forEach.call(langMenus, function (d) { d.open = false; });
       }
     });
-    /* Remember an explicit choice. The English homepage sends a stored 'zh'
-       reader to /zh/; without this, picking English there would bounce back. */
-    Array.prototype.forEach.call(document.querySelectorAll('.lang-menu-panel a, footer .lang-switch a'), function (a) {
-      a.addEventListener('click', function () {
-        try {
-          var code = (a.getAttribute('hreflang') || a.getAttribute('lang') || '').toLowerCase();
-          if (code) localStorage.setItem('ss-lang', code.indexOf('zh') === 0 ? 'zh' : code.split('-')[0]);
-        } catch (e) {}
-      });
-    });
   }
 })();

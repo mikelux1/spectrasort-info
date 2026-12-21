@@ -78,10 +78,10 @@ nav.top .container { display:flex; align-items:center; justify-content:space-bet
 .nav-links a:hover { color:var(--text); }
 @media (max-width:860px){ .nav-links { display:none; } }
 
-/* Language menu (2026-11-01). One globe control for all six website languages,
-   replacing the single EN/中文 link. Details/summary keeps it working without
-   JavaScript; site.js only adds outside-click and Escape close. Lives OUTSIDE
-   .nav-links because that list dies under 860px; the switch must survive. */
+/* Language menu (2026-11-01). One globe control for all six website languages.
+   Details/summary keeps it working without JavaScript; site.js only adds
+   outside-click and Escape close. Lives OUTSIDE .nav-links because that list
+   dies under 860px; the switch must survive. */
 .lang-menu { position:relative; margin:0 4px 0 0; }
 .lang-menu summary {
     display:inline-flex; align-items:center; gap:7px; cursor:pointer;
