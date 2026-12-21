@@ -4,7 +4,7 @@ Updated 2 December 2026
 What it is: An on-device AI photo picker for iPhone that ranks your camera roll by quality and your own taste. It also culls, dedupes and cleans up.
 Price: Free download. Unlimited sorting and five batch actions a week are free forever; $19.99 once for unlimited batch actions, plus custom sort tuning and saved profiles in Studio. No subscription, no account, no credit card to start.
 Platform: iPhone, iOS 18.5 or later. No iPad, Mac, Android or web version.
-Languages: English, French, German, Italian, Spanish and Portuguese (Brazil). The Mainland China edition is 光谱挑片.
+Languages: English, French, German, Italian, Spanish and Portuguese (Brazil).
 Privacy: 100% on-device. Search, scoring and the taste profile run on the iPhone's Neural Engine. No photo uploads, no account, no SpectraSort server.
 Speed: Up to 100 photos a second on recent iPhones. The index is built on the first sort, then kept current automatically.
 Tools: Your Taste, Best Shots, Find a Subject, Like This Photo, Dedupe, Photos of a location. Studio adds seven quality axes, up to three subjects and saved profiles.

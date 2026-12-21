@@ -80,7 +80,6 @@ breadcrumb: Tarifs
     <span class="eyebrow">Un achat</span>
     <h2>Acheté une fois, <span class="grad-text">à vous sur chaque téléphone.</span></h2>
     <p>Premium est lié à votre compte Apple. Sur un nouveau téléphone, touchez <b>Restaurer les achats</b> dans les Réglages. Vous avez acheté Premium dans SpectraSort 2.x ? Même achat, il est repris. Les remboursements sont gérés par Apple sur reportaproblem.apple.com, comme pour tout achat sur l'App Store.</p>
-    <p>Chine continentale : l'édition locale est 光谱挑片, un seul paiement, aux mêmes conditions.</p>
     <p style="color:var(--text-low);font-size:15px;">Tarifs en vigueur avec la version 3.2, novembre 2026. Le prix local est fixé par Apple pour chaque App Store et s'affiche avant l'achat. SpectraSort est édité par Mike Lu ; première sortie en janvier 2026. <a href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134">Fiche App Store</a>.</p>
   </div>
 </section>
@@ -98,7 +97,7 @@ breadcrumb: Tarifs
       <details class="faq-item"><summary>Pourquoi un paiement unique plutôt qu'un abonnement ?</summary><div class="faq-answer">Un sélecteur de photos n'est pas un service. Tout tourne sur votre téléphone — pas de serveur, pas de compte, pas de stockage à payer mois après mois, donc aucun coût à répercuter.</div></details>
       <details class="faq-item"><summary>Faut-il un compte ou une carte pour commencer ?</summary><div class="faq-answer">Non. Téléchargez et triez. Premium s'achète via l'App Store avec votre identifiant Apple, comme n'importe quelle app.</div></details>
       <details class="faq-item"><summary>J'ai acheté Premium dans SpectraSort 2.x — est-ce que je le garde ?</summary><div class="faq-answer">Oui. Même achat, repris automatiquement. S'il n'apparaît pas sur un nouveau téléphone, touchez Restaurer les achats dans les Réglages.</div></details>
-      <details class="faq-item"><summary>Le prix change-t-il selon le pays ?</summary><div class="faq-answer">Apple fixe le prix local pour chaque App Store, et l'App Store l'affiche avant l'achat. L'édition pour la Chine continentale, 光谱挑片, suit les mêmes conditions.</div></details>
+      <details class="faq-item"><summary>Le prix change-t-il selon le pays ?</summary><div class="faq-answer">Apple fixe le prix local pour chaque App Store, et l'App Store l'affiche avant l'achat.</div></details>
     </div>
   </div>
 </section>

@@ -49,7 +49,7 @@ breadcrumb: <the page name in the target language, e.g. Tarifs>
    (`#faq`) stay unchanged. **App Store links stay exactly as they are** — the script
    rewrites `/us/` to the right storefront from the page path.
 6. **Do not translate:** SpectraSort · Studio · iPhone · iOS · App Store · Neural Engine ·
-   Apple · Instagram · WeChat · Xiaohongshu · 光谱挑片. Feature names follow the official
+   Apple · Instagram · WeChat · Xiaohongshu. Feature names follow the official
    table below, capitalised exactly as shown.
 7. **Numbers stay numbers:** 3.2 · 18.5 · 100 photos a second · 30 picks · five actions a week ·
    seven quality axes · up to three subjects · 2026. Translate the words around them, not the

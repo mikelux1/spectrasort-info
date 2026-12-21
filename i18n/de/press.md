@@ -31,7 +31,7 @@ breadcrumb: Presse
           <tr><th>Name</th><td>SpectraSort</td></tr>
           <tr><th>Was es ist</th><td>Eine KI-Fotoauswahl für iPhone. Sie sortiert eine Mediathek nach Qualität und nach einem Geschmacksprofil, das aus dem gelernt wird, was man behält und verwirft. Sie sortiert auch aus, entfernt Duplikate und räumt auf.</td></tr>
           <tr><th>Plattform</th><td>iPhone, iOS 18.5 oder neuer. Keine Version für iPad, Mac, Android oder Web.</td></tr>
-          <tr><th>Sprachen</th><td>Englisch, Französisch, Deutsch, Italienisch, Spanisch und Portugiesisch (Brasilien). Die Ausgabe für das chinesische Festland ist 光谱挑片.</td></tr>
+          <tr><th>Sprachen</th><td>Englisch, Französisch, Deutsch, Italienisch, Spanisch und Portugiesisch (Brasilien).</td></tr>
           <tr><th>Preis</th><td>Kostenloser Download. Unbegrenztes Sortieren und fünf Stapelaktionen pro Woche dauerhaft kostenlos; einmal zahlen für unbegrenzte Stapelaktionen, eigene Sortierungen und gespeicherte Profile in Studio. Kein Abo, kein Konto, keine Kreditkarte zum Start.</td></tr>
           <tr><th>Datenschutz</th><td>100 % auf dem Gerät. Suche, Bewertung und Geschmacksprofil laufen auf der Neural Engine des iPhone. Keine Foto-Uploads, kein Konto, kein SpectraSort-Server.</td></tr>
           <tr><th>Tempo</th><td>Bis zu 100 Fotos pro Sekunde auf aktuellen iPhones. Der Index wird bei der ersten Sortierung aufgebaut und danach automatisch aktuell gehalten.</td></tr>

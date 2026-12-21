@@ -31,7 +31,7 @@ breadcrumb: Stampa
           <tr><th>Nome</th><td>SpectraSort</td></tr>
           <tr><th>Cos'è</th><td>Un selettore foto IA per iPhone che gira sul dispositivo. Classifica un rullino per qualità e per un profilo di gusto appreso da ciò che l'utente conserva e scarta. Inoltre fa selezione, eliminazione dei duplicati e pulizia.</td></tr>
           <tr><th>Piattaforma</th><td>iPhone, iOS 18.5 o successivo. Nessuna versione per iPad, Mac, Android o web.</td></tr>
-          <tr><th>Lingue</th><td>Inglese, francese, tedesco, italiano, spagnolo e portoghese (Brasile). L'edizione per la Cina continentale è 光谱挑片.</td></tr>
+          <tr><th>Lingue</th><td>Inglese, francese, tedesco, italiano, spagnolo e portoghese (Brasile).</td></tr>
           <tr><th>Prezzo</th><td>Download gratuito. Ordinamento illimitato e cinque azioni multiple a settimana gratis per sempre; un solo pagamento per azioni multiple illimitate, ordinamenti personalizzati e profili salvati in Studio. Nessun abbonamento, nessun account, nessuna carta di credito per iniziare.</td></tr>
           <tr><th>Privacy</th><td>100% sul dispositivo. La ricerca, la valutazione e il profilo di gusto girano sul Neural Engine dell'iPhone. Nessun caricamento di foto, nessun account, nessun server SpectraSort.</td></tr>
           <tr><th>Velocità</th><td>Fino a 100 foto al secondo sugli iPhone recenti. L'indice si costruisce al primo ordinamento, poi resta aggiornato da solo.</td></tr>

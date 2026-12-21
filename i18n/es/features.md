@@ -149,7 +149,7 @@ breadcrumb: Funciones
   <div class="container prose rv">
     <span class="eyebrow">Requisitos</span>
     <h2>iPhone, <span class="grad-text">iOS 18.5 o posterior.</span></h2>
-    <p>Se ejecuta en el Neural Engine de Apple; los chips más nuevos indexan y ordenan más rápido. No hace falta Apple Intelligence y no hay bloqueos por región. Idiomas: inglés, francés, alemán, italiano, español y portugués (Brasil), además de 简体中文 en la edición de China continental (光谱挑片). Sin versión para iPad, Mac, Android ni web. Funciona sobre tu fototeca actual en lugar de sustituirla: consulta <a href="/es/ai-photo-organizer-vs-apple-photos/">SpectraSort vs Fotos de Apple</a> y <a href="/es/spectrasort-vs-google-photos/">vs Google Fotos</a>.</p>
+    <p>Se ejecuta en el Neural Engine de Apple; los chips más nuevos indexan y ordenan más rápido. No hace falta Apple Intelligence y no hay bloqueos por región. Idiomas: inglés, francés, alemán, italiano, español y portugués (Brasil). Sin versión para iPad, Mac, Android ni web. Funciona sobre tu fototeca actual en lugar de sustituirla: consulta <a href="/es/ai-photo-organizer-vs-apple-photos/">SpectraSort vs Fotos de Apple</a> y <a href="/es/spectrasort-vs-google-photos/">vs Google Fotos</a>.</p>
     <div class="callout">
       <div class="co-title">No está en esta lista, a propósito</div>
       <ul>

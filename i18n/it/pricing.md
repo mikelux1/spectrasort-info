@@ -80,7 +80,6 @@ breadcrumb: Prezzi
     <span class="eyebrow">Un solo acquisto</span>
     <h2>Comprato una volta, <span class="grad-text">tuo su ogni telefono.</span></h2>
     <p>Premium è legato al tuo account Apple. Su un telefono nuovo, tocca <b>Ripristina acquisti</b> in Impostazioni. Hai comprato Premium in SpectraSort 2.x? È lo stesso acquisto, si trasferisce. I rimborsi li gestisce Apple su reportaproblem.apple.com, come per qualsiasi acquisto sull'App Store.</p>
-    <p>Cina continentale: l'edizione locale è 光谱挑片, un solo pagamento, alle stesse condizioni.</p>
     <p style="color:var(--text-low);font-size:15px;">Prezzi aggiornati alla versione 3.2, novembre 2026. SpectraSort è fatto da Mike Lu; prima uscita a gennaio 2026. <a href="https://apps.apple.com/us/app/spectrasort-ai-photo-picker/id6757512134">Scheda sull'App Store</a>.</p>
   </div>
 </section>
@@ -98,7 +97,7 @@ breadcrumb: Prezzi
       <details class="faq-item"><summary>Perché un pagamento unico invece di un abbonamento?</summary><div class="faq-answer">Un selettore foto non è un servizio. Tutto gira sul tuo telefono — non c'è un server, non c'è un account e non c'è spazio da pagare mese dopo mese, quindi non c'è nessun costo ricorrente da recuperare.</div></details>
       <details class="faq-item"><summary>Serve un account o una carta per iniziare?</summary><div class="faq-answer">No. Scaricala e ordina. Premium si compra tramite l'App Store con il tuo Apple ID, come qualsiasi app.</div></details>
       <details class="faq-item"><summary>Ho comprato Premium in SpectraSort 2.x — lo mantengo?</summary><div class="faq-answer">Sì. È lo stesso acquisto, si trasferisce da solo. Se non compare su un telefono nuovo, tocca Ripristina acquisti in Impostazioni.</div></details>
-      <details class="faq-item"><summary>Il prezzo cambia da paese a paese?</summary><div class="faq-answer">Apple fissa il prezzo locale per ogni Paese e l'App Store lo mostra prima dell'acquisto. Anche l'edizione per la Cina continentale, 光谱挑片, segue le stesse condizioni.</div></details>
+      <details class="faq-item"><summary>Il prezzo cambia da paese a paese?</summary><div class="faq-answer">Apple fissa il prezzo locale per ogni Paese e l'App Store lo mostra prima dell'acquisto.</div></details>
     </div>
   </div>
 </section>

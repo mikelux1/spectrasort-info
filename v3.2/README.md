@@ -95,7 +95,7 @@ loads the site. It is not a secret.
   a week, and the Recently-Deleted caveat.
 - **`sitemap.xml`** — four URLs. The old one pointed at `/privacy.html` and
   `/terms.html`; the footer links to the directory forms, so those are what is
-  listed, with `zh-Hans` alternates. `robots.txt` needs no change.
+  listed. `robots.txt` needs no change.
 
 Both files live **in this folder**, not at the root, on purpose: promoting them
 early would advertise a v3 page that is not live yet.
